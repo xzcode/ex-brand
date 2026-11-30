@@ -4,16 +4,18 @@ Central design repository for EX Zone and the EX family of products.
 
 English | [简体中文](README.zh-CN.md)
 
-## Candidate V1 — geometric identity
+## Approved visual direction v1.0 — LOCKED
 
-![V1 identity board](candidates/v1/preview.svg)
+The owner approved the dark, business-oriented product icon board and a separate silver/white-and-blue EX master wordmark on 2026-11-30. Product shapes, palettes, shading and the **top-right** badge position are fixed. Do not redesign approved icons.
 
-V1 is a design proposal, not an approved brand release. Do not replace existing product icons until the owner approves the direction.
+- [Brand lock / production rules](BRAND_LOCK.md)
+- [Reference manifest and checksums](approved/v1.0/manifest.json)
+- [Contributor rules](AGENTS.md)
 
-- [Individual vector assets](candidates/v1/svg/)
-- [Design specification](candidates/v1/DESIGN.md)
-- [Product manifest](candidates/v1/manifest.json)
+The design direction is approved; production assets and original binary reference archival are pending. Do not use archived candidates in released products.
 
-All candidate versions are retained. The finalized version will be exported for website, desktop, mobile, installer and repository use.
+## Historical candidates
+
+[V1 flat geometric candidate](candidates/v1/) is retained for history only and is not approved.
 
 Trademark and asset licensing decisions are pending.

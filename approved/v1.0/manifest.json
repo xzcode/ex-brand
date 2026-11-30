@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "status": "visual-direction-locked",
+  "approved_on": "2026-11-30",
+  "production_assets_ready": false,
+  "reference_binaries_committed": false,
+  "reference_files": [
+    {
+      "role": "product-board",
+      "original_name": "image(20261130-025902).png",
+      "canonical_path": "approved/v1.0/references/product-board.png",
+      "sha256": "c0164e316e6f8cbf3c404e70f7127e57f8bd17ac28c896350ca5b7e36b5adb3e",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "role": "master-wordmark",
+      "original_name": "image(20261130-025718).png",
+      "canonical_path": "approved/v1.0/references/ex-wordmark.png",
+      "sha256": "76aede49b5ee5ea7290aa2662a06b87463a5bfc227cf15ac598400968e239cc5",
+      "width": 284,
+      "height": 114
+    }
+  ],
+  "badge": {
+    "position": "top-right",
+    "source": "approved-master-wordmark",
+    "allow_restyle": false
+  },
+  "archived_candidate": "candidates/v1",
+  "requires_owner_approval_for_visual_changes": true
+}
