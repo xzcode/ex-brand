@@ -1,0 +1,102 @@
+{
+  "version": "v1",
+  "status": "candidate",
+  "products": [
+    {
+      "slug": "ex-zone",
+      "name": "EX Zone",
+      "description": "Brand identity",
+      "background": "#252A39",
+      "accent": "#BAA8FF",
+      "svg": "svg/ex-zone.svg"
+    },
+    {
+      "slug": "shell-ex",
+      "name": "Shell EX",
+      "description": "SSH & server tools",
+      "background": "#193D35",
+      "accent": "#8CF2C4",
+      "svg": "svg/shell-ex.svg"
+    },
+    {
+      "slug": "db-ex",
+      "name": "DB EX",
+      "description": "Database management",
+      "background": "#223D68",
+      "accent": "#93D8FF",
+      "svg": "svg/db-ex.svg"
+    },
+    {
+      "slug": "toolbox-ex",
+      "name": "Toolbox EX",
+      "description": "Developer utilities",
+      "background": "#184B50",
+      "accent": "#9CECE8",
+      "svg": "svg/toolbox-ex.svg"
+    },
+    {
+      "slug": "diff-ex",
+      "name": "Diff EX",
+      "description": "Compare & merge",
+      "background": "#48356B",
+      "accent": "#DCC2FF",
+      "svg": "svg/diff-ex.svg"
+    },
+    {
+      "slug": "cdc-ex",
+      "name": "CDC EX",
+      "description": "Data change capture",
+      "background": "#17465E",
+      "accent": "#9FE8FF",
+      "svg": "svg/cdc-ex.svg"
+    },
+    {
+      "slug": "office-ex",
+      "name": "Office EX",
+      "description": "Office suite",
+      "background": "#78412B",
+      "accent": "#FFD29B",
+      "svg": "svg/office-ex.svg"
+    },
+    {
+      "slug": "mail-ex",
+      "name": "Mail EX",
+      "description": "Email client",
+      "background": "#32406F",
+      "accent": "#C7D7FF",
+      "svg": "svg/mail-ex.svg"
+    },
+    {
+      "slug": "remote-ex",
+      "name": "Remote EX",
+      "description": "Remote desktop",
+      "background": "#3C3C69",
+      "accent": "#C9C8FF",
+      "svg": "svg/remote-ex.svg"
+    },
+    {
+      "slug": "network-ex",
+      "name": "Network EX",
+      "description": "Virtual networking",
+      "background": "#2D5038",
+      "accent": "#B8F4B0",
+      "svg": "svg/network-ex.svg"
+    },
+    {
+      "slug": "battle-ex",
+      "name": "Battle EX",
+      "description": "Multiplayer platform",
+      "background": "#652F4D",
+      "accent": "#FFC3E3",
+      "svg": "svg/battle-ex.svg"
+    },
+    {
+      "slug": "network-core-ex",
+      "name": "Network Core EX",
+      "description": "Shared networking library",
+      "background": "#374552",
+      "accent": "#C6E8F0",
+      "svg": "svg/network-core-ex.svg"
+    }
+  ]
+}
