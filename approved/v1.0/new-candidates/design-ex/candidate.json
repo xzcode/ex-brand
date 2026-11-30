@@ -1,0 +1,13 @@
+{
+  "slug": "design-ex",
+  "palette": "violet",
+  "concept": "Vector pen nib and control handles",
+  "status": "review-only",
+  "brand_version": "1.0",
+  "badge_sha256": "a4997c8c016c12ab82b12692d9b5e985bb296612b061c66f4bcd41d70a5ae354",
+  "template_sha256": "7cb4338506f5c7abd25942305eb9b315aac2b6de6c1747b364e1317c93dbf2c3",
+  "glyph_sha256": "a73bec664300eeca16d357b0c24832ecdc6bbb6391ba0c8405744eea3c5a2b94",
+  "svg_sha256": "b14becfd35a37eff2b9652ae264bf320f4a9ffaf205d9a6fc88c2ea69470d0d6",
+  "png_sha256": "055feb1b53a6ee7b3ee36ae187a0ee62395fe85817a43f712094aa4b365f4977",
+  "reference_hashes_verified_locally": true
+}
