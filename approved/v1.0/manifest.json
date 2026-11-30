@@ -55,5 +55,19 @@
     "icns": 12,
     "validation": "local review build, 11 ICNS PNG chunks per icon",
     "binary_files_committed": false
+  },
+  "release_candidate": {
+    "version": "v1.0.0-rc.1",
+    "status": "local-review-only",
+    "production_assets_ready": false,
+    "archive_name": "ex-brand-v1.0.0-rc.1.zip",
+    "archive_sha256": "e343b6b30872078904c2206bafc1082a39db55de618af3c05625d83c0772408d",
+    "release_manifest_sha256": "d7fa60e65af72c6814bfb2805d37338f3eb91795bb4a515af3e6d863d578f063",
+    "verified_files": 200,
+    "locked_review_files_unchanged": 162,
+    "website_assets": 32,
+    "binary_archive_committed": false,
+    "github_release_published": false,
+    "verification": "approved/v1.0/tools/release_assets.py"
   }
 }

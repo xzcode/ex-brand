@@ -22,3 +22,6 @@ Trademark and asset licensing decisions are pending.
 
 ## New products
 [Mandatory new product icon specification](approved/v1.0/templates/NEW_PRODUCT.md). The same V1.0 style applies to future EX apps. Existing icons remain immutable. See [implementation review](approved/v1.0/IMPLEMENTATION.md) for asset kit and macOS format status.
+
+## Brand release candidate
+[Local V1.0 RC1 package status and verification](approved/v1.0/RELEASE_RC1.md). No official release is published. Website development may proceed using the locked review assets; do not replace approved product designs.
