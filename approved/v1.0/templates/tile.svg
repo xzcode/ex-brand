@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- V1.0 measured template for NEW products only; do not replace approved originals. -->
+  <defs>
+    <clipPath id="tile"><rect x="8" y="8" width="1008" height="1008" rx="191"/></clipPath>
+    <linearGradient id="base" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="@HIGHLIGHT@"/><stop offset=".45" stop-color="@MID@"/><stop offset="1" stop-color="@DARK@"/></linearGradient>
+    <linearGradient id="band" x1=".2" y1="0" x2=".75" y2="1"><stop stop-color="@DARK@"/><stop offset=".63" stop-color="@ACCENT@"/><stop offset="1" stop-color="@MID@"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#49658b"/><stop offset="1" stop-color="#213853"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#fbfdff"/><stop offset=".55" stop-color="#e2e9f3"/><stop offset="1" stop-color="@INK@"/></linearGradient>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="1024" height="1024" fill="url(#base)"/>
+    <path d="M260 1024 C575 940 831 787 1024 596 V1024 Z" fill="url(#band)"/>
+    <path d="M260 1024 C575 940 831 787 1024 596" fill="none" stroke="@INK@" stroke-opacity=".55" stroke-width="3"/>
+    <path d="M510 0 H1024 V386 C1005 300 949 270 865 248 C796 230 745 221 708 169 C663 105 609 30 510 0 Z" fill="url(#panel)" stroke="#8aa6c4" stroke-opacity=".45" stroke-width="3"/>
+    <g transform="translate(212 239) scale(5.75)" stroke-linecap="round" stroke-linejoin="round">@GLYPH@</g>
+    <image x="705" y="69" width="202" height="73" preserveAspectRatio="xMidYMid meet" xlink:href="data:image/png;base64,@BADGE@"/>
+    <rect x="9" y="9" width="1006" height="1006" rx="191" fill="none" stroke="#a7c5dc" stroke-opacity=".28" stroke-width="5"/>
+  </g>
+</svg>

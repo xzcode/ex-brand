@@ -28,5 +28,32 @@
     "allow_restyle": false
   },
   "archived_candidate": "candidates/v1",
-  "requires_owner_approval_for_visual_changes": true
+  "requires_owner_approval_for_visual_changes": true,
+  "new_product_policy": {
+    "status": "locked",
+    "specification": "approved/v1.0/templates/NEW_PRODUCT.md",
+    "template": "approved/v1.0/templates/tile.svg",
+    "palettes": "approved/v1.0/templates/palettes.json",
+    "composer": "approved/v1.0/tools/new_icon.py",
+    "existing_product_artwork": "immutable",
+    "approved_extracted_master_sha256": "a4997c8c016c12ab82b12692d9b5e985bb296612b061c66f4bcd41d70a5ae354",
+    "candidate_review_required": true
+  },
+  "platform_review_exports": {
+    "png_sizes": [
+      16,
+      24,
+      32,
+      48,
+      64,
+      128,
+      256,
+      512,
+      1024
+    ],
+    "ico": 12,
+    "icns": 12,
+    "validation": "local review build, 11 ICNS PNG chunks per icon",
+    "binary_files_committed": false
+  }
 }

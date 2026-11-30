@@ -1,0 +1,10 @@
+{
+  "navy-blue": {"reference":"ex-zone","highlight":"#486489","mid":"#233550","dark":"#142339","accent":"#1c5db1","ink":"#93d8ff"},
+  "emerald": {"reference":"shell-ex","highlight":"#436479","mid":"#223d48","dark":"#132c2f","accent":"#167c72","ink":"#b9e8df"},
+  "violet": {"reference":"diff-ex","highlight":"#555e8c","mid":"#2f3352","dark":"#262243","accent":"#5b46a2","ink":"#d5c5ff"},
+  "amber": {"reference":"toolbox-ex","highlight":"#496683","mid":"#2a3b4c","dark":"#28251e","accent":"#a4732b","ink":"#efc58b"},
+  "cyan": {"reference":"cdc-ex","highlight":"#3a6881","mid":"#1e3f4d","dark":"#1a3b43","accent":"#107a85","ink":"#9ae7ef"},
+  "copper": {"reference":"office-ex","highlight":"#5a5452","mid":"#34312e","dark":"#302622","accent":"#a15a26","ink":"#ddb68b"},
+  "green": {"reference":"network-ex","highlight":"#3e5f6b","mid":"#1f363c","dark":"#153727","accent":"#2a834f","ink":"#b4ebbc"},
+  "plum": {"reference":"battle-ex","highlight":"#664d6c","mid":"#362f44","dark":"#292133","accent":"#7a335b","ink":"#f0b9df"}
+}

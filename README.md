@@ -19,3 +19,6 @@ The design direction is approved; production assets and original binary referenc
 [V1 flat geometric candidate](candidates/v1/) is retained for history only and is not approved.
 
 Trademark and asset licensing decisions are pending.
+
+## New products
+[Mandatory new product icon specification](approved/v1.0/templates/NEW_PRODUCT.md). The same V1.0 style applies to future EX apps. Existing icons remain immutable. See [implementation review](approved/v1.0/IMPLEMENTATION.md) for asset kit and macOS format status.
