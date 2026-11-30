@@ -31,3 +31,7 @@ Trademark and asset licensing decisions are pending.
 ## Product icon rollout
 
 The owner authorized the locked V1.0 icon assets for application use. The 144 product icon files in [approved/v1.0/icons](approved/v1.0/icons/) match the RC1 archive exactly; [checksums](approved/v1.0/rollout-manifest.json). These are raster-derived exports, not native-HD redesigns. Original source-board archival and official release tagging remain pending.
+
+## Additional products
+
+[Design EX and Execvori EX](approved/v1.0/rollout-v2-manifest.json) use the same V1.0 template and exact common badge. Their approved artwork and exports are in the central icons directory. Existing twelve icon sets are unchanged.

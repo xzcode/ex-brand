@@ -79,5 +79,14 @@
     "icon_inventory_sha256": "ea98efbbc7a1e925cf72894ad5711442cf552cf29ca96148792691aa040bf97f",
     "native_hd": false,
     "manifest": "approved/v1.0/rollout-manifest.json"
+  },
+  "rollout_v2": {
+    "revision": "v1.0.0-rollout.2",
+    "products": [
+      "design-ex",
+      "execvori-ex"
+    ],
+    "manifest": "approved/v1.0/rollout-v2-manifest.json",
+    "previous_rollout_assets_unchanged": true
   }
 }

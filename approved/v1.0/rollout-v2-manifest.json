@@ -1,0 +1,60 @@
+{
+  "revision": "v1.0.0-rollout.2",
+  "brand_version": "1.0",
+  "previous_revision": "v1.0.0-rollout.1",
+  "previous_asset_pin": "7086bb1e6c74a72b023703cd52630376118e7777",
+  "previous_assets_unchanged": true,
+  "new_products": {
+    "design-ex": {
+      "source_candidate_commit": "61a9793e9a36dd38ebb1c814b25c4a97e4389321",
+      "approval_basis": "owner requested continuation after review of both candidate designs; interpreted as approval to integrate exactly as shown",
+      "approved_date": "2026-11-30",
+      "palette": "violet",
+      "concept": "Vector pen nib and control handles",
+      "reviewed_png_sha256": "055feb1b53a6ee7b3ee36ae187a0ee62395fe85817a43f712094aa4b365f4977",
+      "source_svg_sha256": "b14becfd35a37eff2b9652ae264bf320f4a9ffaf205d9a6fc88c2ea69470d0d6",
+      "badge_sha256": "a4997c8c016c12ab82b12692d9b5e985bb296612b061c66f4bcd41d70a5ae354",
+      "files": {
+        "icons/design-ex/1024.png": "055feb1b53a6ee7b3ee36ae187a0ee62395fe85817a43f712094aa4b365f4977",
+        "icons/design-ex/128.png": "664b909dd30d0e0c01c3661ca2f7ad9dca9330626cbb212e6cfb2299370ec4e4",
+        "icons/design-ex/16.png": "7d60069c2ffff8fb655b24fa827a535f7762c5c029b3e06bc031aa826f82dd4d",
+        "icons/design-ex/24.png": "62aa53650f973e0583b18420e9c6690586757d5d9b7b31adf2f4c46315ce3f3e",
+        "icons/design-ex/256.png": "7691ebbc4d4480d36cf5e1a34b9273eb6d4dadea373809e2255e5ff534d8e9db",
+        "icons/design-ex/32.png": "97c65cca1307dd052cf066e452593972dc74132231b1ca276614323e567ed077",
+        "icons/design-ex/48.png": "0df401f69464861d027604314b290922d3444f572264bef198363c8a691a5b42",
+        "icons/design-ex/512.png": "1fecdc9a83518c8fb47c451af319dc8a12b788aa32f2efa920ccd5b5e6e9322d",
+        "icons/design-ex/64.png": "82cbb5bd53cafa9143909c3633359c26c45422dfb4dd89b824022ac0005226ec",
+        "icons/design-ex/icon.icns": "c0b282c6cd7cacfc6e9c222fefed48799b6abfa92a802571dc172eca3117bd0f",
+        "icons/design-ex/icon.ico": "049eb2ac21a3d27ff1f0bb91a89e48028d473f0f2131c656a4208ddc8fddfa25",
+        "icons/design-ex/master.svg": "b14becfd35a37eff2b9652ae264bf320f4a9ffaf205d9a6fc88c2ea69470d0d6",
+        "icons/design-ex/native.png": "055feb1b53a6ee7b3ee36ae187a0ee62395fe85817a43f712094aa4b365f4977"
+      }
+    },
+    "execvori-ex": {
+      "source_candidate_commit": "61a9793e9a36dd38ebb1c814b25c4a97e4389321",
+      "approval_basis": "owner requested continuation after review of both candidate designs; interpreted as approval to integrate exactly as shown",
+      "approved_date": "2026-11-30",
+      "palette": "cyan",
+      "concept": "Coordinated execution paths and forward arrow",
+      "reviewed_png_sha256": "169f0865fc33f14599813f5a382b2337b9ae2d8cf6916a243b986b5c6e63adc3",
+      "source_svg_sha256": "1e5998a62d57b4774ac7c1f055259229d3da24db481daa4bef615735e0ea9a58",
+      "badge_sha256": "a4997c8c016c12ab82b12692d9b5e985bb296612b061c66f4bcd41d70a5ae354",
+      "files": {
+        "icons/execvori-ex/1024.png": "169f0865fc33f14599813f5a382b2337b9ae2d8cf6916a243b986b5c6e63adc3",
+        "icons/execvori-ex/128.png": "3e7306a71e5ff71c686dcd2092ee97296ab970749a0e1bde5faab0bc2f670367",
+        "icons/execvori-ex/16.png": "8ee1d586d8143268f4a0f31389441314a0f5dd2d3382e4924589714239e2a630",
+        "icons/execvori-ex/24.png": "8ef592a2279fb8ddcf3d47fad58d954bc478fccc3f2e247ba20720699e0c42be",
+        "icons/execvori-ex/256.png": "5c902daa171ed60f38b83f98368b49617b70cb5ccd58d40bdcc047fa580e35b7",
+        "icons/execvori-ex/32.png": "389c4a826c3665659bb4695d092d1d1a3c9cefdcb960f5fab20075403c8731be",
+        "icons/execvori-ex/48.png": "7003c863891a1f650d5ca8fb276161db3692eece18ccd21a4306bb49bcadf38d",
+        "icons/execvori-ex/512.png": "a949972462022849ace919624c33458e23105a7d28b75170dc715b04c2271aa8",
+        "icons/execvori-ex/64.png": "9e42336e9f2bcac892adbbbaec0ecc0573f5561df056ac0014cd38f34d51a4b0",
+        "icons/execvori-ex/icon.icns": "303ddfc1620898e6d9b09bde7a832b25c2ddd2993bab91b3c0ff2cd13def861a",
+        "icons/execvori-ex/icon.ico": "2bbccf8e9e911c571e7c873e170a4deb2e46fef7c95efd98c4935cfe9d2ef291",
+        "icons/execvori-ex/master.svg": "1e5998a62d57b4774ac7c1f055259229d3da24db481daa4bef615735e0ea9a58",
+        "icons/execvori-ex/native.png": "169f0865fc33f14599813f5a382b2337b9ae2d8cf6916a243b986b5c6e63adc3"
+      }
+    }
+  },
+  "official_release": false
+}

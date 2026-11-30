@@ -29,3 +29,7 @@
 ## 全系列图标替换
 
 用户已确认现有 V1.0 图标用于各应用统一品牌。[12 套图标及全部平台格式](approved/v1.0/icons/) 共 144 个文件，与 RC1 素材包校验一致。[资源校验清单](approved/v1.0/rollout-manifest.json)。大尺寸属于原图放大导出；原始展板归档及正式 Release 标签仍待完成。
+
+## 新增产品
+
+Design EX、Execvori EX 已按固定模板补齐，详见[第二批资源校验清单](approved/v1.0/rollout-v2-manifest.json)。原有 12 套产品图标保持不变。

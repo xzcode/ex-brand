@@ -9,7 +9,7 @@ MASTER_SHA='76aede49b5ee5ea7290aa2662a06b87463a5bfc227cf15ac598400968e239cc5'
 # All future badges use the same extracted master; no fonts or generated mark variants.
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def compose(slug,palette,glyph_path,out_root):
-    if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*-ex',slug) or slug in EXISTING:
+    if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*-ex',slug) or slug in EXISTING or (ROOT/'icons'/slug).exists():
         raise ValueError('Use a new product slug ending in -ex; existing icons are locked')
     ref=ROOT/'references/ex-wordmark.png'; badge=ROOT/'brand/ex-wordmark-native.png'
     if digest(ref)!=MASTER_SHA: raise ValueError('Master reference differs from locked original')
