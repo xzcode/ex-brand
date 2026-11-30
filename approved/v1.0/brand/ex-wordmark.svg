@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="26 11 214 77" role="img" aria-label="EX">
+  <!-- Traced from the owner-approved wordmark; one immutable source for all badges. -->
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="0.16" y2="1"><stop stop-color="#fbfcfe"/><stop offset=".36" stop-color="#e9ebf1"/><stop offset="1" stop-color="#b6bbc9"/></linearGradient>
+    <linearGradient id="cross" x1="0" y1="0" x2=".25" y2="1"><stop stop-color="#ffffff"/><stop offset=".33" stop-color="#e7e9ef"/><stop offset=".34" stop-color="#c5cad6"/><stop offset="1" stop-color="#9aa3b7"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#00b8f5"/><stop offset=".55" stop-color="#0589f7"/><stop offset="1" stop-color="#0862eb"/></linearGradient>
+  </defs>
+  <path fill="url(#silver)" d="M28 87Q26 87 27 84L54 22Q60 12 70 12H146L139 25Q136 30 132 30H76Q73 30 72 34L58 67Q57 69 59 69H131L119 82Q115 87 110 87Z M70 58L76 43Q77 42 79 42H130L122 55Q120 58 116 58Z"/>
+  <path fill="url(#silver)" d="M124.5 87L169.3 45.5L180 61L154 84Q151 87 148 87Z"/>
+  <path fill="url(#blue)" d="M186.5 33L206.5 14Q209 12 212 12H239L199.5 49.5Z"/>
+  <path fill="url(#cross)" d="M151 12H164Q167 12 170 15L226.5 87H203Q200 87 198 84L149 19Q147 16 150 12Z"/>
+</svg>
