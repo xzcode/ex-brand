@@ -1,6 +1,8 @@
-# EX 系列 Logo 设计仓库
+# EX Brand — EX 品牌资源中心
 
 [English](README.md) | 简体中文
+
+统一品牌资源仓库：[xzcode/ex-brand](https://github.com/xzcode/ex-brand)。
 
 ## 已确认视觉方向 V1.0 — 锁定
 

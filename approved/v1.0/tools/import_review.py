@@ -6,7 +6,7 @@ def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('clone',type=Path);p.add_argument('--apply',action='store_true');a=p.parse_args()
     clone=a.clone.resolve(); dest=clone/'approved/v1.0'
-    if not (clone/'.git').exists() or not (clone/'BRAND_LOCK.md').is_file():raise SystemExit('Expected the ex-series-logos Git clone')
+    if not (clone/'.git').exists() or not (clone/'BRAND_LOCK.md').is_file():raise SystemExit('Expected the ex-brand Git clone')
     entries=json.loads((ROOT/'asset-checksums.json').read_text())['files']; copies=[]
     for rel,expected in entries.items():
         source=ROOT/rel;target=dest/rel

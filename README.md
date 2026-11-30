@@ -1,6 +1,8 @@
-# EX Series Logos
+# EX Brand
 
-Central design repository for EX Zone and the EX family of products.
+Central brand and design resource repository for EX Zone and the EX family of products.
+
+Canonical repository: [xzcode/ex-brand](https://github.com/xzcode/ex-brand).
 
 English | [简体中文](README.zh-CN.md)
 

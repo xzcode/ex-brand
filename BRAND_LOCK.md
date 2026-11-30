@@ -1,6 +1,7 @@
 # EX Series — Approved visual direction v1.0 / 品牌视觉锁定
 
 Status: **Owner-approved visual direction — LOCKED** (2026-11-30).
+Canonical repository: [xzcode/ex-brand](https://github.com/xzcode/ex-brand). Repository naming changes do not change the locked visual design or asset checksums.
 This is a design-direction lock, not a release of production-ready image assets.
 
 ## Authoritative references (the owner's exact selections)

@@ -69,5 +69,6 @@
     "binary_archive_committed": false,
     "github_release_published": false,
     "verification": "approved/v1.0/tools/release_assets.py"
-  }
+  },
+  "canonical_repository": "xzcode/ex-brand"
 }
