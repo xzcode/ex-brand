@@ -52,3 +52,22 @@ Exact rollout revision workflows were inspected. Shell EX desktop packages and V
 - New-product Design EX and Execvori EX candidate SVG sources are archived in new-candidates/ and await owner approval. No candidate has been installed or used by the products or website.
 
 No new release was manually published in this follow-up. Workflow results are snapshots; verify again before any release.
+
+## Rollout.2 — Design EX and Execvori EX
+
+The owner requested continuation following review of both new candidates; this was interpreted as authorization to integrate the exact reviewed artwork. No visual changes were made. Both 1024 PNG renders matched the original candidate SHA-256 values exactly. 26 new product asset files (including SVG masters and PNG/ICO/ICNS) are pinned at `70ac6162242840d73bb19b1e3a26ebf819d4293f`; all previous rollout files are unchanged. See [rollout-v2-manifest.json](rollout-v2-manifest.json).
+
+| Target | Integration commit | Scope |
+| --- | --- | --- |
+| Design EX master | [b78edda](https://github.com/xzcode/design-ex/commit/b78eddad2578bde34a86178e63fb8de041092ea2) | Brand files only; master still contains foundation rather than the full editor |
+| Design EX milestone/m9-photo-editing | [77a39ad](https://github.com/xzcode/design-ex/commit/77a39ad11ab0c6459b000db8b7cbaaca4fa846e7) | Packaging icon, workbench logo, favicon, README and pinned provenance; no milestone merge |
+| Execvori EX master | [d2c940a](https://github.com/xzcode/execvori-ex/commit/d2c940a3379c8b332588fa260f48b8a43f2da377) | README and pinned brand assets; existing service/CLI scope only |
+| EX Zone master | [892d9f7](https://github.com/xzcode/ex-zone/commit/892d9f7c96645d6f6099151209a62f7caca6da3d) | Both products in the catalog, docs, download/version routes and search; 168 localized pages, 555 deployment assets |
+
+Website checks: clean cached dependency install, six release tests, 12-product live metadata sync, Astro/Pagefind build, desktop/mobile browser checks in three languages, and Cloudflare dry-run passed. Neither new product had a published release record in the checked snapshot. Original UI file and original brand images remain unchanged. No production deployment or installer release was performed.
+
+### CI status follow-up
+
+- DB EX [Verify](https://github.com/xzcode/db-ex/actions/runs/46401943352), Diff EX [desktop verification](https://github.com/xzcode/diff-ex/actions/runs/46401963776), Office EX [integration and preview distribution](https://github.com/xzcode/office-ex/actions/runs/46404656208), CDC EX [V1 CI](https://github.com/xzcode/cdc-ex/actions/runs/46404719458): completed successfully.
+- Design EX M9 branding revision [CI](https://github.com/xzcode/design-ex/actions/runs/46415455371) and [Desktop build](https://github.com/xzcode/design-ex/actions/runs/46415455358), Execvori EX [Build and smoke](https://github.com/xzcode/execvori-ex/actions/runs/46415462601): completed successfully.
+- No exact-rollout CI records were returned for Mail EX and Network EX. Remote EX modern emulator runtime failure remains an open device acceptance item. Existing releases must not be described as rebranded merely because new code builds passed. No manual release was published.
