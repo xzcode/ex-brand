@@ -70,5 +70,14 @@
     "github_release_published": false,
     "verification": "approved/v1.0/tools/release_assets.py"
   },
-  "canonical_repository": "xzcode/ex-brand"
+  "canonical_repository": "xzcode/ex-brand",
+  "rollout": {
+    "revision": "v1.0.0-rollout.1",
+    "status": "approved for existing product icon rollout by owner",
+    "canonical_repository": "xzcode/ex-brand",
+    "icon_files_committed": true,
+    "icon_inventory_sha256": "ea98efbbc7a1e925cf72894ad5711442cf552cf29ca96148792691aa040bf97f",
+    "native_hd": false,
+    "manifest": "approved/v1.0/rollout-manifest.json"
+  }
 }

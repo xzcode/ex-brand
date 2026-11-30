@@ -27,3 +27,7 @@ Trademark and asset licensing decisions are pending.
 
 ## Brand release candidate
 [Local V1.0 RC1 package status and verification](approved/v1.0/RELEASE_RC1.md). No official release is published. Website development may proceed using the locked review assets; do not replace approved product designs.
+
+## Product icon rollout
+
+The owner authorized the locked V1.0 icon assets for application use. The 144 product icon files in [approved/v1.0/icons](approved/v1.0/icons/) match the RC1 archive exactly; [checksums](approved/v1.0/rollout-manifest.json). These are raster-derived exports, not native-HD redesigns. Original source-board archival and official release tagging remain pending.
