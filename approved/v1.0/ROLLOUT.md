@@ -41,3 +41,14 @@ Office EX received a concurrent M8 merge; the original push was rejected, then t
 - Android launcher density exports and iOS opaque assets are derived from the same locked artwork. DB EX preserves its previously required macOS transparent safe inset; platform-specific variants are recorded, not described as byte-identical to the common export. System tray and notification glyphs are retained.
 - No new software release, installer build, production website deployment, repository social-preview upload, full cross-platform build or device display validation was performed. Those are follow-up tasks. Existing downloadable installers remain unchanged until their next verified release.
 - Design EX, Execvori EX and future products require separately approved icons under the locked new-product specification. No ad hoc logo variants were created for them.
+
+## Follow-up CI review — 2026-11-30
+
+Exact rollout revision workflows were inspected. Shell EX desktop packages and Verify, Toolbox EX desktop builds, Remote EX desktop development builds/checks and visual acceptance, Battle EX Windows desktop build and platform business acceptance completed successfully. DB EX and Diff EX CI were still in progress when inspected. No exact-rollout workflow run was found for Mail EX or Network EX at the time of review.
+
+- Office EX: Linux/macOS preview packaging and verify passed, Windows failed EX_BRAND_ICON_MISMATCH for office-ex.svg. Fixed with byte-preserving Git attributes in xzcode/office-ex@7925900aca52980a43441a9a4936cdf5d44c4ff1. A fresh worktree with core.autocrlf=true built all 12 assets and verified the original SVG SHA-256. Follow-up CI in progress.
+- CDC EX: real UI acceptance hit 401 for the new root logo URL. Fixed in xzcode/cdc-ex@95574543b00a66a8d493255becabf2fc8c50234d by using the pre-existing authorized favicon route for the exact embedded raster and stylesheet classes (no auth/CSP relaxation). Embedded raster SHA-256 and two Vue logo references/template compilation passed. Follow-up full CI in progress.
+- Remote EX: Android and iOS build jobs and legacy emulator acceptance passed; modern Android runtime failed due to emulator graphics assertion/boot errors. Real device acceptance remains open.
+- New-product Design EX and Execvori EX candidate SVG sources are archived in new-candidates/ and await owner approval. No candidate has been installed or used by the products or website.
+
+No new release was manually published in this follow-up. Workflow results are snapshots; verify again before any release.
