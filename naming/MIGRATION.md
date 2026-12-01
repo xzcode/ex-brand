@@ -26,3 +26,7 @@ Audit actual display names, app and installer IDs, update URLs/signatures, local
 ## Reporting and recovery
 
 Record before/after repository ID, commit/ref, actual commands, passing/blocked checks and preserved compatibility identities. Stop affected batch on failure, preserve evidence and evaluate rollback against current refs/dependents before further changes. N1 alone changes no application or website, makes no external rename, publishes no release, and keeps the EX Brand/EX Zone names and domain.
+
+## N2 execution attempt — 2026-12-01
+
+[Preflight and permission blocker](N2_PREFLIGHT.md) records the rejected Diff EX pilot and all fifteen repository observations. N2 is not complete; zero of thirteen repositories renamed. Registry migration states remain planned. Resume with an explicitly authorized Administration-write credential, fresh preflight and the same name-only patch/verification gates.

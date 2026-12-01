@@ -592,5 +592,12 @@
       },
       "migration_state": "unchanged"
     }
-  ]
+  ],
+  "n2_preflight": {
+    "date": "2026-12-01",
+    "status": "blocked-by-token-administration-write",
+    "evidence": "naming/n2-preflight.json",
+    "repositories_renamed": 0,
+    "pilot": "diff-ex"
+  }
 }

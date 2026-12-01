@@ -1,0 +1,11 @@
+# N2 repository rename preflight — blocked (2026-12-01)
+
+The owner instructed N2. The fifteen registered repositories were checked by ID, current name, branch, visibility, tag, release, ruleset/protection and active workflow state. All thirteen target names returned HTTP 404 to the active credential. No GitHub Pages sites were found. The workflow audit covered current default branches and the latest Design milestone branch; it found no direct old-name Actions uses references in that scope. External consumers and other branches are not covered.
+
+The first pilot, xzcode/diff-ex -> xzcode/ex-diff, used GitHub's update-repository endpoint with only the name field. GitHub returned HTTP 403: Resource not accessible by personal access token. The existing repository's metadata, branch/tag inventory, release/asset metadata, protection and ruleset snapshot matched before and after the rejected request. The target still returned 404. All thirteen original names and IDs were separately rechecked. No further rename requests were made. The registry retains all thirteen planned states.
+
+The admin flag from a repository read is not proof of token Administration write access. Resume only after the owner supplies an authorized credential with actual repository Administration read/write permission on the intended repositories. Keep the regular source-push credential separate where possible. Do not commit or log secrets. Recheck every destination, source ID, active workflow and current refs before resuming.
+
+DB EX and Execvori EX had active CI at preflight. Do not interrupt active builds/releases. Legacy repository guards and references also need review. EX Zone currently uses a strict release sync with old repository slugs and redirect:error; a rename could block future refresh until the registry mapping is integrated, but failed strict refresh retains the last-known snapshot. Coordinate that change before website cutover. GitHub does not redirect old-name Actions/reusable workflow calls.
+
+See [sanitized machine-readable evidence](n2-preflight.json) and [migration gates](MIGRATION.md). The evidence stores point-in-time counts and commit IDs, not draft release contents or credentials. No applications, releases, brand images or website were changed.
