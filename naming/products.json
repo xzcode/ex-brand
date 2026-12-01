@@ -1,0 +1,596 @@
+{
+  "schema_version": 1,
+  "naming_version": "1.0",
+  "approval_scope": "N1 naming standard only; no repository rename, source migration or release",
+  "owner": "xzcode",
+  "brand": "EX",
+  "ecosystem": "EX Series",
+  "website": "EX Zone",
+  "website_origin": "https://ex-zone.com",
+  "visual_brand_version": "1.0",
+  "snapshot": {
+    "checked_on": "2026-12-01",
+    "all_current_repositories_resolved": true,
+    "current_repository_admin_and_push_reported": true,
+    "target_lookup": "All 13 target names returned NOT_FOUND in the active connection; not a guarantee of availability or rename API authorization. Recheck at N2."
+  },
+  "entries": [
+    {
+      "id": "shell-ex",
+      "kind": "application",
+      "legacy_display_name": "Shell EX",
+      "target_display_name": "EX Shell",
+      "repository_id": "1468624378",
+      "current_repository": "xzcode/shell-ex",
+      "target_repository": "xzcode/ex-shell",
+      "observed_default_branch": "master",
+      "rename_required": true,
+      "repository_aliases": [
+        "xzcode/shell-ex"
+      ],
+      "target_slug": "ex-shell",
+      "target_installer_stem": "EX-Shell",
+      "website_product_slug": "ex-shell",
+      "website_route_mappings": [
+        {
+          "legacy": "/products/shell-ex/",
+          "target": "/products/ex-shell/"
+        },
+        {
+          "legacy": "/downloads/shell-ex/",
+          "target": "/downloads/ex-shell/"
+        },
+        {
+          "legacy": "/docs/shell-ex/",
+          "target": "/docs/ex-shell/"
+        },
+        {
+          "legacy": "/products/shell-ex/versions/",
+          "target": "/products/ex-shell/versions/"
+        }
+      ],
+      "asset": {
+        "brand_version": "1.0",
+        "path": "approved/v1.0/icons/shell-ex/native.png",
+        "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
+        "sha256": "37b4a2cab24e202c0245551e69f328a930c3167d78f3c1c8f1088a7ce67ddaf9"
+      },
+      "migration_state": "planned"
+    },
+    {
+      "id": "db-ex",
+      "kind": "application",
+      "legacy_display_name": "DB EX",
+      "target_display_name": "EX DB",
+      "repository_id": "1468638278",
+      "current_repository": "xzcode/db-ex",
+      "target_repository": "xzcode/ex-db",
+      "observed_default_branch": "master",
+      "rename_required": true,
+      "repository_aliases": [
+        "xzcode/db-ex"
+      ],
+      "target_slug": "ex-db",
+      "target_installer_stem": "EX-DB",
+      "website_product_slug": "ex-db",
+      "website_route_mappings": [
+        {
+          "legacy": "/products/db-ex/",
+          "target": "/products/ex-db/"
+        },
+        {
+          "legacy": "/downloads/db-ex/",
+          "target": "/downloads/ex-db/"
+        },
+        {
+          "legacy": "/docs/db-ex/",
+          "target": "/docs/ex-db/"
+        },
+        {
+          "legacy": "/products/db-ex/versions/",
+          "target": "/products/ex-db/versions/"
+        }
+      ],
+      "asset": {
+        "brand_version": "1.0",
+        "path": "approved/v1.0/icons/db-ex/native.png",
+        "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
+        "sha256": "dde578082cee32f92671dd5306a098bb3f3fa92ccd46455eb9328eec972de5cd"
+      },
+      "migration_state": "planned"
+    },
+    {
+      "id": "toolbox-ex",
+      "kind": "application",
+      "legacy_display_name": "Toolbox EX",
+      "target_display_name": "EX Toolbox",
+      "repository_id": "1465103557",
+      "current_repository": "xzcode/toolbox-ex",
+      "target_repository": "xzcode/ex-toolbox",
+      "observed_default_branch": "master",
+      "rename_required": true,
+      "repository_aliases": [
+        "xzcode/toolbox-ex"
+      ],
+      "target_slug": "ex-toolbox",
+      "target_installer_stem": "EX-Toolbox",
+      "website_product_slug": "ex-toolbox",
+      "website_route_mappings": [
+        {
+          "legacy": "/products/toolbox-ex/",
+          "target": "/products/ex-toolbox/"
+        },
+        {
+          "legacy": "/downloads/toolbox-ex/",
+          "target": "/downloads/ex-toolbox/"
+        },
+        {
+          "legacy": "/docs/toolbox-ex/",
+          "target": "/docs/ex-toolbox/"
+        },
+        {
+          "legacy": "/products/toolbox-ex/versions/",
+          "target": "/products/ex-toolbox/versions/"
+        }
+      ],
+      "asset": {
+        "brand_version": "1.0",
+        "path": "approved/v1.0/icons/toolbox-ex/native.png",
+        "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
+        "sha256": "73fdb53d817bb1d9cba1c72e68c42d8c7a99deea20b27f11d478951d4b22768c"
+      },
+      "migration_state": "planned"
+    },
+    {
+      "id": "diff-ex",
+      "kind": "application",
+      "legacy_display_name": "Diff EX",
+      "target_display_name": "EX Diff",
+      "repository_id": "1474312085",
+      "current_repository": "xzcode/diff-ex",
+      "target_repository": "xzcode/ex-diff",
+      "observed_default_branch": "master",
+      "rename_required": true,
+      "repository_aliases": [
+        "xzcode/diff-ex"
+      ],
+      "target_slug": "ex-diff",
+      "target_installer_stem": "EX-Diff",
+      "website_product_slug": "ex-diff",
+      "website_route_mappings": [
+        {
+          "legacy": "/products/diff-ex/",
+          "target": "/products/ex-diff/"
+        },
+        {
+          "legacy": "/downloads/diff-ex/",
+          "target": "/downloads/ex-diff/"
+        },
+        {
+          "legacy": "/docs/diff-ex/",
+          "target": "/docs/ex-diff/"
+        },
+        {
+          "legacy": "/products/diff-ex/versions/",
+          "target": "/products/ex-diff/versions/"
+        }
+      ],
+      "asset": {
+        "brand_version": "1.0",
+        "path": "approved/v1.0/icons/diff-ex/native.png",
+        "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
+        "sha256": "ee406efc7e24953ef4d37c8f27b66f62e5144945ecd4e5f56eee130a49f105a4"
+      },
+      "migration_state": "planned"
+    },
+    {
+      "id": "cdc-ex",
+      "kind": "application",
+      "legacy_display_name": "CDC EX",
+      "target_display_name": "EX CDC",
+      "repository_id": "1472868372",
+      "current_repository": "xzcode/cdc-ex",
+      "target_repository": "xzcode/ex-cdc",
+      "observed_default_branch": "master",
+      "rename_required": true,
+      "repository_aliases": [
+        "xzcode/cdc-ex"
+      ],
+      "target_slug": "ex-cdc",
+      "target_installer_stem": "EX-CDC",
+      "website_product_slug": "ex-cdc",
+      "website_route_mappings": [
+        {
+          "legacy": "/products/cdc-ex/",
+          "target": "/products/ex-cdc/"
+        },
+        {
+          "legacy": "/downloads/cdc-ex/",
+          "target": "/downloads/ex-cdc/"
+        },
+        {
+          "legacy": "/docs/cdc-ex/",
+          "target": "/docs/ex-cdc/"
+        },
+        {
+          "legacy": "/products/cdc-ex/versions/",
+          "target": "/products/ex-cdc/versions/"
+        }
+      ],
+      "asset": {
+        "brand_version": "1.0",
+        "path": "approved/v1.0/icons/cdc-ex/native.png",
+        "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
+        "sha256": "0253444c763ab48140ed5e0d211c671345866469b031b8c3c96bd7575d535a41"
+      },
+      "migration_state": "planned"
+    },
+    {
+      "id": "office-ex",
+      "kind": "application",
+      "legacy_display_name": "Office EX",
+      "target_display_name": "EX Office",
+      "repository_id": "1469921872",
+      "current_repository": "xzcode/office-ex",
+      "target_repository": "xzcode/ex-office",
+      "observed_default_branch": "master",
+      "rename_required": true,
+      "repository_aliases": [
+        "xzcode/office-ex"
+      ],
+      "target_slug": "ex-office",
+      "target_installer_stem": "EX-Office",
+      "website_product_slug": "ex-office",
+      "website_route_mappings": [
+        {
+          "legacy": "/products/office-ex/",
+          "target": "/products/ex-office/"
+        },
+        {
+          "legacy": "/downloads/office-ex/",
+          "target": "/downloads/ex-office/"
+        },
+        {
+          "legacy": "/docs/office-ex/",
+          "target": "/docs/ex-office/"
+        },
+        {
+          "legacy": "/products/office-ex/versions/",
+          "target": "/products/ex-office/versions/"
+        }
+      ],
+      "asset": {
+        "brand_version": "1.0",
+        "path": "approved/v1.0/icons/office-ex/native.png",
+        "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
+        "sha256": "e7ba773f4a4e8fd131f9702ac4b293986e134d5b9440542c03019234d555cd17"
+      },
+      "migration_state": "planned"
+    },
+    {
+      "id": "mail-ex",
+      "kind": "application",
+      "legacy_display_name": "Mail EX",
+      "target_display_name": "EX Mail",
+      "repository_id": "1474110282",
+      "current_repository": "xzcode/mail-ex",
+      "target_repository": "xzcode/ex-mail",
+      "observed_default_branch": "master",
+      "rename_required": true,
+      "repository_aliases": [
+        "xzcode/mail-ex"
+      ],
+      "target_slug": "ex-mail",
+      "target_installer_stem": "EX-Mail",
+      "website_product_slug": "ex-mail",
+      "website_route_mappings": [
+        {
+          "legacy": "/products/mail-ex/",
+          "target": "/products/ex-mail/"
+        },
+        {
+          "legacy": "/downloads/mail-ex/",
+          "target": "/downloads/ex-mail/"
+        },
+        {
+          "legacy": "/docs/mail-ex/",
+          "target": "/docs/ex-mail/"
+        },
+        {
+          "legacy": "/products/mail-ex/versions/",
+          "target": "/products/ex-mail/versions/"
+        }
+      ],
+      "asset": {
+        "brand_version": "1.0",
+        "path": "approved/v1.0/icons/mail-ex/native.png",
+        "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
+        "sha256": "a82d0f4527f73926188db89ba24fa072ec61243dfd1356b3abdfacda3409c6f0"
+      },
+      "migration_state": "planned"
+    },
+    {
+      "id": "remote-ex",
+      "kind": "application",
+      "legacy_display_name": "Remote EX",
+      "target_display_name": "EX Remote",
+      "repository_id": "1471387276",
+      "current_repository": "xzcode/remote-ex",
+      "target_repository": "xzcode/ex-remote",
+      "observed_default_branch": "master",
+      "rename_required": true,
+      "repository_aliases": [
+        "xzcode/remote-ex"
+      ],
+      "target_slug": "ex-remote",
+      "target_installer_stem": "EX-Remote",
+      "website_product_slug": "ex-remote",
+      "website_route_mappings": [
+        {
+          "legacy": "/products/remote-ex/",
+          "target": "/products/ex-remote/"
+        },
+        {
+          "legacy": "/downloads/remote-ex/",
+          "target": "/downloads/ex-remote/"
+        },
+        {
+          "legacy": "/docs/remote-ex/",
+          "target": "/docs/ex-remote/"
+        },
+        {
+          "legacy": "/products/remote-ex/versions/",
+          "target": "/products/ex-remote/versions/"
+        }
+      ],
+      "asset": {
+        "brand_version": "1.0",
+        "path": "approved/v1.0/icons/remote-ex/native.png",
+        "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
+        "sha256": "247ff1627728eb5c47db3a6b58f922dc49b17dad0add1c00a710e67a2e6ae854"
+      },
+      "migration_state": "planned"
+    },
+    {
+      "id": "network-ex",
+      "kind": "application",
+      "legacy_display_name": "Network EX",
+      "target_display_name": "EX Network",
+      "repository_id": "1471614643",
+      "current_repository": "xzcode/network-ex",
+      "target_repository": "xzcode/ex-network",
+      "observed_default_branch": "master",
+      "rename_required": true,
+      "repository_aliases": [
+        "xzcode/network-ex"
+      ],
+      "target_slug": "ex-network",
+      "target_installer_stem": "EX-Network",
+      "website_product_slug": "ex-network",
+      "website_route_mappings": [
+        {
+          "legacy": "/products/network-ex/",
+          "target": "/products/ex-network/"
+        },
+        {
+          "legacy": "/downloads/network-ex/",
+          "target": "/downloads/ex-network/"
+        },
+        {
+          "legacy": "/docs/network-ex/",
+          "target": "/docs/ex-network/"
+        },
+        {
+          "legacy": "/products/network-ex/versions/",
+          "target": "/products/ex-network/versions/"
+        }
+      ],
+      "asset": {
+        "brand_version": "1.0",
+        "path": "approved/v1.0/icons/network-ex/native.png",
+        "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
+        "sha256": "ba050a988f123c47e17360cb0a23d0d9cbe700732fa72c82856f5575066ff7fb"
+      },
+      "migration_state": "planned"
+    },
+    {
+      "id": "battle-ex",
+      "kind": "application",
+      "legacy_display_name": "Battle EX",
+      "target_display_name": "EX Battle",
+      "repository_id": "1474142358",
+      "current_repository": "xzcode/battle-ex",
+      "target_repository": "xzcode/ex-battle",
+      "observed_default_branch": "master",
+      "rename_required": true,
+      "repository_aliases": [
+        "xzcode/battle-ex"
+      ],
+      "target_slug": "ex-battle",
+      "target_installer_stem": "EX-Battle",
+      "website_product_slug": "ex-battle",
+      "website_route_mappings": [
+        {
+          "legacy": "/products/battle-ex/",
+          "target": "/products/ex-battle/"
+        },
+        {
+          "legacy": "/downloads/battle-ex/",
+          "target": "/downloads/ex-battle/"
+        },
+        {
+          "legacy": "/docs/battle-ex/",
+          "target": "/docs/ex-battle/"
+        },
+        {
+          "legacy": "/products/battle-ex/versions/",
+          "target": "/products/ex-battle/versions/"
+        }
+      ],
+      "asset": {
+        "brand_version": "1.0",
+        "path": "approved/v1.0/icons/battle-ex/native.png",
+        "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
+        "sha256": "bac4a9a18a6ea37c2575da848e5d5e31e3e3224befbadcee6a289c4b886d4752"
+      },
+      "migration_state": "planned"
+    },
+    {
+      "id": "design-ex",
+      "kind": "application",
+      "legacy_display_name": "Design EX",
+      "target_display_name": "EX Design",
+      "repository_id": "1477306962",
+      "current_repository": "xzcode/design-ex",
+      "target_repository": "xzcode/ex-design",
+      "observed_default_branch": "master",
+      "rename_required": true,
+      "repository_aliases": [
+        "xzcode/design-ex"
+      ],
+      "target_slug": "ex-design",
+      "target_installer_stem": "EX-Design",
+      "website_product_slug": "ex-design",
+      "website_route_mappings": [
+        {
+          "legacy": "/products/design-ex/",
+          "target": "/products/ex-design/"
+        },
+        {
+          "legacy": "/downloads/design-ex/",
+          "target": "/downloads/ex-design/"
+        },
+        {
+          "legacy": "/docs/design-ex/",
+          "target": "/docs/ex-design/"
+        },
+        {
+          "legacy": "/products/design-ex/versions/",
+          "target": "/products/ex-design/versions/"
+        }
+      ],
+      "asset": {
+        "brand_version": "1.0",
+        "path": "approved/v1.0/icons/design-ex/native.png",
+        "commit": "70ac6162242840d73bb19b1e3a26ebf819d4293f",
+        "sha256": "055feb1b53a6ee7b3ee36ae187a0ee62395fe85817a43f712094aa4b365f4977"
+      },
+      "migration_state": "planned"
+    },
+    {
+      "id": "execvori-ex",
+      "kind": "application",
+      "legacy_display_name": "Execvori EX",
+      "target_display_name": "EX Execvori",
+      "repository_id": "1477618665",
+      "current_repository": "xzcode/execvori-ex",
+      "target_repository": "xzcode/ex-execvori",
+      "observed_default_branch": "master",
+      "rename_required": true,
+      "repository_aliases": [
+        "xzcode/execvori-ex"
+      ],
+      "target_slug": "ex-execvori",
+      "target_installer_stem": "EX-Execvori",
+      "website_product_slug": "ex-execvori",
+      "website_route_mappings": [
+        {
+          "legacy": "/products/execvori-ex/",
+          "target": "/products/ex-execvori/"
+        },
+        {
+          "legacy": "/downloads/execvori-ex/",
+          "target": "/downloads/ex-execvori/"
+        },
+        {
+          "legacy": "/docs/execvori-ex/",
+          "target": "/docs/ex-execvori/"
+        },
+        {
+          "legacy": "/products/execvori-ex/versions/",
+          "target": "/products/ex-execvori/versions/"
+        }
+      ],
+      "asset": {
+        "brand_version": "1.0",
+        "path": "approved/v1.0/icons/execvori-ex/native.png",
+        "commit": "70ac6162242840d73bb19b1e3a26ebf819d4293f",
+        "sha256": "169f0865fc33f14599813f5a382b2337b9ae2d8cf6916a243b986b5c6e63adc3"
+      },
+      "migration_state": "planned"
+    },
+    {
+      "id": "network-core-ex",
+      "kind": "library",
+      "legacy_display_name": "Network Core EX",
+      "target_display_name": "EX Network Core",
+      "repository_id": "1474143072",
+      "current_repository": "xzcode/network-core-ex",
+      "target_repository": "xzcode/ex-network-core",
+      "observed_default_branch": "master",
+      "rename_required": true,
+      "repository_aliases": [
+        "xzcode/network-core-ex"
+      ],
+      "target_slug": "ex-network-core",
+      "target_installer_stem": null,
+      "website_product_slug": null,
+      "website_route_mappings": [],
+      "asset": {
+        "brand_version": "1.0",
+        "path": "approved/v1.0/icons/network-core-ex/native.png",
+        "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
+        "sha256": "afe51766ddac62e193ec500b12d953b9aa6931bd548d61c0d46cc6aa3f0b07e8"
+      },
+      "migration_state": "planned"
+    },
+    {
+      "id": "ex-brand",
+      "kind": "brand",
+      "legacy_display_name": "EX Brand",
+      "target_display_name": "EX Brand",
+      "repository_id": "1477281766",
+      "current_repository": "xzcode/ex-brand",
+      "target_repository": "xzcode/ex-brand",
+      "observed_default_branch": "master",
+      "rename_required": false,
+      "repository_aliases": [
+        "xzcode/ex-series-logos"
+      ],
+      "target_slug": "ex-brand",
+      "target_installer_stem": null,
+      "website_product_slug": null,
+      "website_route_mappings": [],
+      "asset": {
+        "brand_version": "1.0",
+        "path": "approved/v1.0/brand/ex-wordmark-native.png",
+        "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
+        "sha256": "a4997c8c016c12ab82b12692d9b5e985bb296612b061c66f4bcd41d70a5ae354"
+      },
+      "migration_state": "unchanged"
+    },
+    {
+      "id": "ex-zone",
+      "kind": "website",
+      "legacy_display_name": "EX Zone",
+      "target_display_name": "EX Zone",
+      "repository_id": "1477274184",
+      "current_repository": "xzcode/ex-zone",
+      "target_repository": "xzcode/ex-zone",
+      "observed_default_branch": "master",
+      "rename_required": false,
+      "repository_aliases": [],
+      "target_slug": "ex-zone",
+      "target_installer_stem": null,
+      "website_product_slug": null,
+      "website_route_mappings": [],
+      "asset": {
+        "brand_version": "1.0",
+        "path": "approved/v1.0/icons/ex-zone/native.png",
+        "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
+        "sha256": "a2d0ead09b545b5bbe8337ed84075f8381ee3cceeae105da515f65f954e26b91"
+      },
+      "migration_state": "unchanged"
+    }
+  ]
+}

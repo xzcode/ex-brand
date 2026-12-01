@@ -8,9 +8,20 @@ EXISTING={'ex-zone','shell-ex','db-ex','toolbox-ex','diff-ex','cdc-ex','office-e
 MASTER_SHA='76aede49b5ee5ea7290aa2662a06b87463a5bfc227cf15ac598400968e239cc5'
 # All future badges use the same extracted master; no fonts or generated mark variants.
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def validate_new_slug(slug):
+    # N1: protect canonical names, legacy aliases and immutable asset paths.
+    registry=json.loads((ROOT.parents[1]/'naming/products.json').read_text(encoding='utf-8'))
+    reserved=set(EXISTING)
+    for row in registry['entries']:
+        reserved.update((row['id'],row['target_slug'],row['current_repository'].split('/')[-1],row['target_repository'].split('/')[-1]))
+        reserved.update(a.split('/')[-1] for a in row.get('repository_aliases',[]))
+    if not re.fullmatch(r'ex-[a-z0-9]+(?:-[a-z0-9]+)*',slug) or slug.endswith('-ex'):
+        raise ValueError('Use an unused canonical ex-product slug')
+    if slug in reserved or (ROOT/'icons'/slug).exists() or (ROOT/'new-candidates'/slug).exists():
+        raise ValueError('Registered name or existing artwork is locked')
+
 def compose(slug,palette,glyph_path,out_root):
-    if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*-ex',slug) or slug in EXISTING or (ROOT/'icons'/slug).exists():
-        raise ValueError('Use a new product slug ending in -ex; existing icons are locked')
+    validate_new_slug(slug)
     ref=ROOT/'references/ex-wordmark.png'; badge=ROOT/'brand/ex-wordmark-native.png'
     if digest(ref)!=MASTER_SHA: raise ValueError('Master reference differs from locked original')
     expected=(ROOT/'brand/ex-wordmark-native.sha256').read_text().strip()

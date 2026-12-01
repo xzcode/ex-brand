@@ -35,3 +35,7 @@ The owner authorized the locked V1.0 icon assets for application use. The 144 pr
 ## Additional products
 
 [Design EX and Execvori EX](approved/v1.0/rollout-v2-manifest.json) use the same V1.0 template and exact common badge. Their approved artwork and exports are in the central icons directory. Existing twelve icon sets are unchanged.
+
+## EX-first naming convention — N1
+
+The owner approved the [EX Series naming standard V1.0](NAMING.md). Display names use EX Product; new repository and technical slugs use ex-product. [Central registry](naming/products.json) · [Migration gates](naming/MIGRATION.md) · [中文规范](NAMING.zh-CN.md). N1 is a naming-policy change only; no product repository or live website has been renamed. All approved visual assets remain unchanged.

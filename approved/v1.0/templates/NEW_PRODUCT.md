@@ -14,7 +14,7 @@
 
 1. Ensure the two original source PNGs are present and match the locked SHA-256 values. Run `python tools/build_assets.py` if the extracted master is missing; verify its checksum against `brand/ex-wordmark-native.sha256` (the extraction is fixed; do not replace the checksum to accept changes).
 2. Create `glyph.json` with 1–24 SVG paths in a 100×100 coordinate space. Example syntax for a geometry test only: `[{"d":"M15 50H85","style":"stroke","width":8}]`. The script uses the fixed metal gradient. No embedded images, scripts, external links, text or per-product badge graphics.
-3. Run `python tools/new_icon.py --slug <new-product-ex> --palette <palette-key> --glyph glyph.json`. Output goes to `new-candidates/<slug>/` and includes the rendered 1024 px PNG, SVG and provenance JSON. Existing slugs and existing output directories are refused.
+3. Run `python tools/new_icon.py --slug <ex-new-product> --palette <palette-key> --glyph glyph.json`. Output goes to `new-candidates/<slug>/` and includes the rendered 1024 px PNG, SVG and provenance JSON. Existing slugs, registered aliases and existing output directories are refused. See the [EX-first naming standard](../../../NAMING.md).
 4. Review the actual candidate in context and record the owner's approval. The SVG is self-contained (embedded canonical raster EX mark); it is not a purely vector logo. For a future fully vector master, faithfully trace and verify the selected wordmark separately before replacing anything.
 5. Export PNG, ICO and ICNS after approval, record hashes, and publish through this central repository. Use a pinned asset release in product repositories and EX Zone; do not recreate icons locally.
 

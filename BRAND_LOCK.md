@@ -57,3 +57,7 @@ Logo ownership, licensing, and trademark clearance are separate and have not yet
 
 ## Future products (mandatory)
 All newly added EX products follow V1.0. Read [new product specifications](approved/v1.0/templates/NEW_PRODUCT.md), use the fixed measured template and palette families, and reuse the checksum-locked shared master PNG. Only the new product's central glyph and existing palette-family selection may vary. Existing icon artwork must remain untouched. The template is a review implementation for new products, not authority to redesign old ones. New visual direction, a new color family, or any template/mark change requires explicit owner approval. Review every new candidate before release. A product repository must consume approved assets from a pinned central release; never generate its own logo.
+
+## Naming is separate from visual identity
+
+The [EX-first naming standard V1.0](NAMING.md) changes the planned public naming convention only. Existing asset paths, exact artwork, hashes, visual rules and historical references remain unchanged. Resolve new names through [the central naming registry](naming/products.json), rather than renaming existing icon directories.

@@ -9,3 +9,7 @@ Verify the two source checksums before asset production. If either source is mis
 For any NEW product, follow approved/v1.0/templates/NEW_PRODUCT.md. Use the locked template, existing palette families, and one verified shared EX mark. Only design the new central glyph and choose its existing palette. Never overwrite or regenerate any existing product; no new visual family without explicit owner approval. Always keep new outputs review-only until accepted.
 
 The canonical brand resource repository is xzcode/ex-brand. All current and future EX projects must use this repository for approved brand assets and rules.
+
+## Naming standard (N1)
+
+Read [NAMING.md](NAMING.md) and [naming/products.json](naming/products.json) before naming a new EX product or migrating a name. Display names use EX Product; new technical slugs use ex-product. Stable existing product IDs, aliases and pinned asset paths remain unchanged. N1 approval is not permission to rename repositories, change application identities, or deploy. Follow [migration gates](naming/MIGRATION.md) and the owner's stage-specific instructions. Run the naming validator when editing the registry. Never redesign artwork for a name change.

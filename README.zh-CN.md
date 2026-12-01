@@ -33,3 +33,7 @@
 ## 新增产品
 
 Design EX、Execvori EX 已按固定模板补齐，详见[第二批资源校验清单](approved/v1.0/rollout-v2-manifest.json)。原有 12 套产品图标保持不变。
+
+## EX 前缀命名规范 — N1
+
+已建立 [统一命名规范 V1.0](NAMING.zh-CN.md)、[全系列映射表](naming/products.json) 和 [迁移验收规范](naming/MIGRATION.md)。对外使用 EX 产品名，技术命名使用 ex-product。N1 仅锁定规则，未执行仓库及软件改名，原有图标和官网保持不变。
