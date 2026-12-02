@@ -17,10 +17,10 @@
     "n2_reconciliation": {
       "checked_on": "2026-12-02",
       "repositories_checked": 15,
-      "renamed_verified": 6,
-      "remaining": 7,
+      "renamed_verified": 13,
+      "remaining": 0,
       "unchanged": 2,
-      "note": "All 15 repository IDs and default branches matched the N1 registry. Six in-place moves were observed. The other seven target names returned 404. No Administration-write credential update or rename request was made in this reconciliation."
+      "note": "Owner completed repository renames manually. All target repositories resolved by canonical name to their original repository IDs, public visibility and master default branch. N2 repository name cutover complete; N3 application migration remains separate."
     }
   },
   "entries": [
@@ -156,10 +156,10 @@
       "legacy_display_name": "Diff EX",
       "target_display_name": "EX Diff",
       "repository_id": "1474312085",
-      "current_repository": "xzcode/diff-ex",
+      "current_repository": "xzcode/ex-diff",
       "target_repository": "xzcode/ex-diff",
       "observed_default_branch": "master",
-      "rename_required": true,
+      "rename_required": false,
       "repository_aliases": [
         "xzcode/diff-ex"
       ],
@@ -190,7 +190,7 @@
         "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
         "sha256": "ee406efc7e24953ef4d37c8f27b66f62e5144945ecd4e5f56eee130a49f105a4"
       },
-      "migration_state": "planned"
+      "migration_state": "renamed"
     },
     {
       "id": "cdc-ex",
@@ -198,10 +198,10 @@
       "legacy_display_name": "CDC EX",
       "target_display_name": "EX CDC",
       "repository_id": "1472868372",
-      "current_repository": "xzcode/cdc-ex",
+      "current_repository": "xzcode/ex-cdc",
       "target_repository": "xzcode/ex-cdc",
       "observed_default_branch": "master",
-      "rename_required": true,
+      "rename_required": false,
       "repository_aliases": [
         "xzcode/cdc-ex"
       ],
@@ -232,7 +232,7 @@
         "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
         "sha256": "0253444c763ab48140ed5e0d211c671345866469b031b8c3c96bd7575d535a41"
       },
-      "migration_state": "planned"
+      "migration_state": "renamed"
     },
     {
       "id": "office-ex",
@@ -282,10 +282,10 @@
       "legacy_display_name": "Mail EX",
       "target_display_name": "EX Mail",
       "repository_id": "1474110282",
-      "current_repository": "xzcode/mail-ex",
+      "current_repository": "xzcode/ex-mail",
       "target_repository": "xzcode/ex-mail",
       "observed_default_branch": "master",
-      "rename_required": true,
+      "rename_required": false,
       "repository_aliases": [
         "xzcode/mail-ex"
       ],
@@ -316,7 +316,7 @@
         "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
         "sha256": "a82d0f4527f73926188db89ba24fa072ec61243dfd1356b3abdfacda3409c6f0"
       },
-      "migration_state": "planned"
+      "migration_state": "renamed"
     },
     {
       "id": "remote-ex",
@@ -324,10 +324,10 @@
       "legacy_display_name": "Remote EX",
       "target_display_name": "EX Remote",
       "repository_id": "1471387276",
-      "current_repository": "xzcode/remote-ex",
+      "current_repository": "xzcode/ex-remote",
       "target_repository": "xzcode/ex-remote",
       "observed_default_branch": "master",
-      "rename_required": true,
+      "rename_required": false,
       "repository_aliases": [
         "xzcode/remote-ex"
       ],
@@ -358,7 +358,7 @@
         "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
         "sha256": "247ff1627728eb5c47db3a6b58f922dc49b17dad0add1c00a710e67a2e6ae854"
       },
-      "migration_state": "planned"
+      "migration_state": "renamed"
     },
     {
       "id": "network-ex",
@@ -366,10 +366,10 @@
       "legacy_display_name": "Network EX",
       "target_display_name": "EX Network",
       "repository_id": "1471614643",
-      "current_repository": "xzcode/network-ex",
+      "current_repository": "xzcode/ex-network",
       "target_repository": "xzcode/ex-network",
       "observed_default_branch": "master",
-      "rename_required": true,
+      "rename_required": false,
       "repository_aliases": [
         "xzcode/network-ex"
       ],
@@ -400,7 +400,7 @@
         "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
         "sha256": "ba050a988f123c47e17360cb0a23d0d9cbe700732fa72c82856f5575066ff7fb"
       },
-      "migration_state": "planned"
+      "migration_state": "renamed"
     },
     {
       "id": "battle-ex",
@@ -408,10 +408,10 @@
       "legacy_display_name": "Battle EX",
       "target_display_name": "EX Battle",
       "repository_id": "1474142358",
-      "current_repository": "xzcode/battle-ex",
+      "current_repository": "xzcode/ex-battle",
       "target_repository": "xzcode/ex-battle",
       "observed_default_branch": "master",
-      "rename_required": true,
+      "rename_required": false,
       "repository_aliases": [
         "xzcode/battle-ex"
       ],
@@ -442,7 +442,7 @@
         "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
         "sha256": "bac4a9a18a6ea37c2575da848e5d5e31e3e3224befbadcee6a289c4b886d4752"
       },
-      "migration_state": "planned"
+      "migration_state": "renamed"
     },
     {
       "id": "design-ex",
@@ -539,10 +539,10 @@
       "legacy_display_name": "Network Core EX",
       "target_display_name": "EX Network Core",
       "repository_id": "1474143072",
-      "current_repository": "xzcode/network-core-ex",
+      "current_repository": "xzcode/ex-network-core",
       "target_repository": "xzcode/ex-network-core",
       "observed_default_branch": "master",
-      "rename_required": true,
+      "rename_required": false,
       "repository_aliases": [
         "xzcode/network-core-ex"
       ],
@@ -556,7 +556,7 @@
         "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
         "sha256": "afe51766ddac62e193ec500b12d953b9aa6931bd548d61c0d46cc6aa3f0b07e8"
       },
-      "migration_state": "planned"
+      "migration_state": "renamed"
     },
     {
       "id": "ex-brand",

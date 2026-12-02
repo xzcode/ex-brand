@@ -22,7 +22,7 @@ class NamingTests(unittest.TestCase):
     def test_n1_baseline(self):
         rows = self.registry["entries"]
         self.assertEqual(len(rows), 15)
-        self.assertEqual(sum(r["rename_required"] for r in rows), 7)
+        self.assertEqual(sum(r["rename_required"] for r in rows), 0)
         self.assertEqual(sum(r["kind"] == "application" for r in rows), 12)
         self.assertEqual(sum(len(r["website_route_mappings"]) for r in rows), 48)
         self.assertEqual({r["id"] for r in rows if r["migration_state"] == "unchanged"}, {"ex-brand", "ex-zone"})
@@ -49,7 +49,7 @@ class NamingTests(unittest.TestCase):
         self.invalid(lambda r: r[0]["website_route_mappings"][0].update(target="/products/db-ex/"), "Route mappings")
 
     def test_premature_completion(self):
-        self.invalid(lambda r: next(row for row in r if row["rename_required"]).update(migration_state="renamed"), "Completed/current")
+        self.invalid(lambda r: r[0].update(current_repository="xzcode/shell-ex",rename_required=True,migration_state="renamed"), "Completed/current")
 
     def test_checksum(self):
         self.invalid(lambda r: r[0]["asset"].update(sha256="0"*64), "Asset checksum")
@@ -77,7 +77,8 @@ class NamingTests(unittest.TestCase):
 
     def test_n2_reconciliation(self):
         rows = self.registry["entries"]
-        expected = {"shell-ex", "db-ex", "toolbox-ex", "office-ex", "design-ex", "execvori-ex"}
+        expected = {r["id"] for r in rows if r["kind"] in {"application","library"}}
+        self.assertEqual(len(expected), 13)
         self.assertEqual({r["id"] for r in rows if r["migration_state"] == "renamed"}, expected)
         index = validate(self.registry)
         for row in rows:

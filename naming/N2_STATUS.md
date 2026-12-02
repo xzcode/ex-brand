@@ -1,22 +1,25 @@
-# N2 reconciliation — 2026-12-02
+# N2 reconciliation — complete (2026-12-02)
 
-**Partially complete: 6 of 13 in-place repository moves verified.**
+The owner completed the remaining GitHub repository renames manually. All 15 canonical repository names were independently queried and matched the original numeric IDs, public visibility and master default branch. All 13 required in-place renames are verified; EX Brand and EX Zone remain unchanged. No additional rename request was made. The original 403 in N2_PREFLIGHT.md is historical; it no longer blocks the name cutover.
 
-All fifteen N1 repository IDs and default branches were rechecked with the GitHub repository connector. The six new names resolve to the original IDs; the remaining seven source names still resolve to their original IDs and the seven target names returned HTTP 404. EX Brand and EX Zone are unchanged. These are verified observations of current state, not claims that this reconciliation performed the renames.
+| Original repository | Current repository | ID |
+| --- | --- | --- |
+| shell-ex | ex-shell | 1468624378 |
+| db-ex | ex-db | 1468638278 |
+| toolbox-ex | ex-toolbox | 1465103557 |
+| diff-ex | ex-diff | 1474312085 |
+| cdc-ex | ex-cdc | 1472868372 |
+| office-ex | ex-office | 1469921872 |
+| mail-ex | ex-mail | 1474110282 |
+| remote-ex | ex-remote | 1471387276 |
+| network-ex | ex-network | 1471614643 |
+| battle-ex | ex-battle | 1474142358 |
+| design-ex | ex-design | 1477306962 |
+| execvori-ex | ex-pilot | 1477618665 |
+| network-core-ex | ex-network-core | 1474143072 |
+| ex-brand | ex-brand | 1477281766 |
+| ex-zone | ex-zone | 1477274184 |
 
-See [machine-readable observations](n2-reconciliation.json) and the authoritative [registry](products.json).
+The registry retains legacy IDs, aliases, asset paths and checksums. Repository names do not establish application-level migration or upgrade compatibility. N3 source/branding and CI reference cleanup remain per-project work; N4 installation compatibility, N5 website UI V2.0 and route cutover, and N6 release verification remain separate.
 
-| Verified current repository | Original repository |
-| --- | --- |
-| ex-shell | shell-ex |
-| ex-db | db-ex |
-| ex-toolbox | toolbox-ex |
-| ex-office | office-ex |
-| ex-design | design-ex |
-| ex-pilot | execvori-ex |
-
-Pending: diff-ex, cdc-ex, mail-ex, remote-ex, network-ex, battle-ex, network-core-ex. The earlier Administration-write 403 has not been cleared by a separately confirmed credential update. Do not repeatedly retry blocked management operations. No repository rename requests were issued during this reconciliation.
-
-The website uses the confirmed current repository slugs for live links and release API requests, while stable product IDs, routes, existing asset URLs and historical provenance remain unchanged. Do not infer N3 application branding or installer compatibility from a repository move.
-
-N2 preflight documentation remains a historical record. Recheck current repository IDs, permissions, and branch/CI state before the next remaining rename; do not recreate legacy names.
+See [verified observations](n2-reconciliation.json), [registry](products.json) and [migration gates](MIGRATION.md). Website release refresh uses immutable repository IDs and accepts only registered old/new URL prefixes. Direct repository links use confirmed current names. Old website routes and historical installer filenames are preserved.

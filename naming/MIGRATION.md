@@ -33,4 +33,8 @@ Record before/after repository ID, commit/ref, actual commands, passing/blocked 
 
 ## N2 reconciliation — 2026-12-02
 
-[Current verified status](N2_STATUS.md): six of thirteen repository moves are verified, seven remain pending, and two are unchanged. The 2026-12-01 preflight above is historical. Use the current registry for live repository names.
+[Current verified status](N2_STATUS.md): seven of thirteen repository moves are verified, six remain pending, and two are unchanged. The 2026-12-01 preflight above is historical. Use the current registry for live repository names.
+
+## N2 completion — 2026-12-02
+
+The owner manually completed all repository renames. The canonical names and original IDs of all 15 repositories have been rechecked. All 13 required moves are verified. See [current completion record](N2_STATUS.md). Earlier preflight and partial reconciliation entries above are historical; no remaining repository rename is required. N3–N6 remain separate.

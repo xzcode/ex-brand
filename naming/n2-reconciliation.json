@@ -1,10 +1,10 @@
 {
   "stage": "N2",
   "checked_on": "2026-12-02",
-  "status": "partially-complete",
+  "status": "complete",
   "rename_requests_this_turn": 0,
-  "verified_renamed": 6,
-  "remaining": 7,
+  "verified_renamed": 13,
+  "remaining": 0,
   "unchanged": 2,
   "rows": [
     {
@@ -38,19 +38,19 @@
       "id": "diff-ex",
       "repository_id": "1474312085",
       "previous_registered_repository": "xzcode/diff-ex",
-      "verified_current_repository": "xzcode/diff-ex",
+      "verified_current_repository": "xzcode/ex-diff",
       "target_repository": "xzcode/ex-diff",
       "default_branch": "master",
-      "state": "planned"
+      "state": "renamed"
     },
     {
       "id": "cdc-ex",
       "repository_id": "1472868372",
       "previous_registered_repository": "xzcode/cdc-ex",
-      "verified_current_repository": "xzcode/cdc-ex",
+      "verified_current_repository": "xzcode/ex-cdc",
       "target_repository": "xzcode/ex-cdc",
       "default_branch": "master",
-      "state": "planned"
+      "state": "renamed"
     },
     {
       "id": "office-ex",
@@ -65,37 +65,37 @@
       "id": "mail-ex",
       "repository_id": "1474110282",
       "previous_registered_repository": "xzcode/mail-ex",
-      "verified_current_repository": "xzcode/mail-ex",
+      "verified_current_repository": "xzcode/ex-mail",
       "target_repository": "xzcode/ex-mail",
       "default_branch": "master",
-      "state": "planned"
+      "state": "renamed"
     },
     {
       "id": "remote-ex",
       "repository_id": "1471387276",
       "previous_registered_repository": "xzcode/remote-ex",
-      "verified_current_repository": "xzcode/remote-ex",
+      "verified_current_repository": "xzcode/ex-remote",
       "target_repository": "xzcode/ex-remote",
       "default_branch": "master",
-      "state": "planned"
+      "state": "renamed"
     },
     {
       "id": "network-ex",
       "repository_id": "1471614643",
       "previous_registered_repository": "xzcode/network-ex",
-      "verified_current_repository": "xzcode/network-ex",
+      "verified_current_repository": "xzcode/ex-network",
       "target_repository": "xzcode/ex-network",
       "default_branch": "master",
-      "state": "planned"
+      "state": "renamed"
     },
     {
       "id": "battle-ex",
       "repository_id": "1474142358",
       "previous_registered_repository": "xzcode/battle-ex",
-      "verified_current_repository": "xzcode/battle-ex",
+      "verified_current_repository": "xzcode/ex-battle",
       "target_repository": "xzcode/ex-battle",
       "default_branch": "master",
-      "state": "planned"
+      "state": "renamed"
     },
     {
       "id": "design-ex",
@@ -119,10 +119,10 @@
       "id": "network-core-ex",
       "repository_id": "1474143072",
       "previous_registered_repository": "xzcode/network-core-ex",
-      "verified_current_repository": "xzcode/network-core-ex",
+      "verified_current_repository": "xzcode/ex-network-core",
       "target_repository": "xzcode/ex-network-core",
       "default_branch": "master",
-      "state": "planned"
+      "state": "renamed"
     },
     {
       "id": "ex-brand",
