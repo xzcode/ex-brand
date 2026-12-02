@@ -67,4 +67,4 @@ N1 leaves external repositories, applications, website, DNS and releases untouch
 
 ## EX Pilot — 2026-12-02
 
-The owner approved EX Pilot in place of the previous Execvori EX name and proposed EX Execvori name. Target repository: xzcode/ex-pilot. The former proposed name/slug remains a lookup alias only, never a published repository. Keep the existing repository, stable product ID, asset path and hashes until the separately authorized cutover; N2 remains blocked on repository Administration write access.
+The owner approved EX Pilot in place of the previous Execvori EX name and proposed EX Execvori name. Target repository: xzcode/ex-pilot. The former proposed name/slug remains a lookup alias only, never a published repository. Repository rename verified on 2026-12-02: xzcode/ex-pilot retains ID 1477618665, master, and history. Keep the stable product ID, legacy alias, asset path and hashes.

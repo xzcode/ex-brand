@@ -40,4 +40,4 @@ The owner authorized the locked V1.0 icon assets for application use. The 144 pr
 
 The owner approved the [EX Series naming standard V1.0](NAMING.md). Display names use EX Product; new repository and technical slugs use ex-product. [Central registry](naming/products.json) · [Migration gates](naming/MIGRATION.md) · [中文规范](NAMING.zh-CN.md). N1 is a naming-policy change only; no product repository or live website has been renamed. All approved visual assets remain unchanged.
 
-**Name update (2026-12-02):** Execvori EX is now **EX Pilot**. The target repository is ex-pilot; original icon assets and legacy identity are retained. See [the registry](naming/products.json).
+**Name update (2026-12-02):** Execvori EX is now **EX Pilot**. The current repository is ex-pilot; original icon assets and legacy identity are retained. See [the registry](naming/products.json).

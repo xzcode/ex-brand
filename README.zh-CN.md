@@ -38,4 +38,4 @@ Design EX、Execvori EX 已按固定模板补齐，详见[第二批资源校验�
 
 已建立 [统一命名规范 V1.0](NAMING.zh-CN.md)、[全系列映射表](naming/products.json) 和 [迁移验收规范](naming/MIGRATION.md)。对外使用 EX 产品名，技术命名使用 ex-product。N1 仅锁定规则，未执行仓库及软件改名，原有图标和官网保持不变。
 
-**2026-12-02 名称更新：** Execvori EX 更名为 **EX Pilot**，目标仓库 ex-pilot；原 Logo 和稳定标识保留。详见[命名映射](naming/products.json)。
+**2026-12-02 名称更新：** Execvori EX 更名为 **EX Pilot**，现仓库 ex-pilot；原 Logo 和稳定标识保留。详见[命名映射](naming/products.json)。

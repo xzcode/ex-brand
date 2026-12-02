@@ -22,7 +22,7 @@ class NamingTests(unittest.TestCase):
     def test_n1_baseline(self):
         rows = self.registry["entries"]
         self.assertEqual(len(rows), 15)
-        self.assertEqual(sum(r["rename_required"] for r in rows), 13)
+        self.assertEqual(sum(r["rename_required"] for r in rows), 12)
         self.assertEqual(sum(r["kind"] == "application" for r in rows), 12)
         self.assertEqual(sum(len(r["website_route_mappings"]) for r in rows), 48)
         self.assertEqual({r["id"] for r in rows if r["migration_state"] == "unchanged"}, {"ex-brand", "ex-zone"})
@@ -70,7 +70,7 @@ class NamingTests(unittest.TestCase):
         row = next(r for r in self.registry["entries"] if r["id"] == "execvori-ex")
         self.assertEqual(row["target_display_name"], "EX Pilot")
         self.assertEqual(row["target_repository"], "xzcode/ex-pilot")
-        self.assertEqual(row["current_repository"], "xzcode/execvori-ex")
+        self.assertEqual(row["current_repository"], "xzcode/ex-pilot")
         self.assertEqual(row["asset"]["path"], "approved/v1.0/icons/execvori-ex/native.png")
         for alias in ("ex pilot", "ex-pilot", "execvori ex", "ex execvori", "ex-execvori", "xzcode/ex-execvori"):
             self.assertEqual(index[alias], "execvori-ex")

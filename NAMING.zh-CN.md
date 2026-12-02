@@ -43,4 +43,4 @@ N5 验证新旧产品、下载、文档及版本路径在英文、简中、繁�
 
 ## EX Pilot — 2026-12-02
 
-用户确认原 Execvori EX 改为 EX Pilot；此前拟定的 EX Execvori / ex-execvori 不再作为正式目标，仅用于查询兼容。原仓库 execvori-ex、稳定产品 ID、素材路径和哈希保持不变；ex-pilot 是尚未生效的仓库目标，N2 权限阻塞仍待解除。
+用户确认原 Execvori EX 改为 EX Pilot；此前拟定的 EX Execvori / ex-execvori 不再作为正式目标，仅用于查询兼容。已核验仓库原地改名为 ex-pilot，仓库 ID 1477618665 不变。稳定产品 ID、旧别名、素材路径和哈希保持不变。

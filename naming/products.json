@@ -13,7 +13,7 @@
     "all_current_repositories_resolved": true,
     "current_repository_admin_and_push_reported": true,
     "target_lookup": "All 13 target names returned NOT_FOUND in the active connection; not a guarantee of availability or rename API authorization. Recheck at N2.",
-    "pilot_name_check": "2026-12-02: xzcode/ex-pilot and prior proposed xzcode/ex-execvori both returned NOT_FOUND; availability and Administration write access still require N2 verification."
+    "pilot_name_check": "2026-12-02: xzcode/ex-pilot and the former execvori-ex URL both resolve to repository ID 1477618665; default branch master retained. In-place rename verified after a concurrent repository operation."
   },
   "entries": [
     {
@@ -484,10 +484,10 @@
       "legacy_display_name": "Execvori EX",
       "target_display_name": "EX Pilot",
       "repository_id": "1477618665",
-      "current_repository": "xzcode/execvori-ex",
+      "current_repository": "xzcode/ex-pilot",
       "target_repository": "xzcode/ex-pilot",
       "observed_default_branch": "master",
-      "rename_required": true,
+      "rename_required": false,
       "repository_aliases": [
         "xzcode/execvori-ex"
       ],
@@ -518,7 +518,7 @@
         "commit": "70ac6162242840d73bb19b1e3a26ebf819d4293f",
         "sha256": "169f0865fc33f14599813f5a382b2337b9ae2d8cf6916a243b986b5c6e63adc3"
       },
-      "migration_state": "planned",
+      "migration_state": "renamed",
       "name_aliases": [
         "EX Execvori",
         "ex-execvori",
