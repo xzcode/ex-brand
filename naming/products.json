@@ -13,7 +13,15 @@
     "all_current_repositories_resolved": true,
     "current_repository_admin_and_push_reported": true,
     "target_lookup": "All 13 target names returned NOT_FOUND in the active connection; not a guarantee of availability or rename API authorization. Recheck at N2.",
-    "pilot_name_check": "2026-12-02: xzcode/ex-pilot and the former execvori-ex URL both resolve to repository ID 1477618665; default branch master retained. In-place rename verified after a concurrent repository operation."
+    "pilot_name_check": "2026-12-02: xzcode/ex-pilot and the former execvori-ex URL both resolve to repository ID 1477618665; default branch master retained. In-place rename verified after a concurrent repository operation.",
+    "n2_reconciliation": {
+      "checked_on": "2026-12-02",
+      "repositories_checked": 15,
+      "renamed_verified": 6,
+      "remaining": 7,
+      "unchanged": 2,
+      "note": "All 15 repository IDs and default branches matched the N1 registry. Six in-place moves were observed. The other seven target names returned 404. No Administration-write credential update or rename request was made in this reconciliation."
+    }
   },
   "entries": [
     {
@@ -22,10 +30,10 @@
       "legacy_display_name": "Shell EX",
       "target_display_name": "EX Shell",
       "repository_id": "1468624378",
-      "current_repository": "xzcode/shell-ex",
+      "current_repository": "xzcode/ex-shell",
       "target_repository": "xzcode/ex-shell",
       "observed_default_branch": "master",
-      "rename_required": true,
+      "rename_required": false,
       "repository_aliases": [
         "xzcode/shell-ex"
       ],
@@ -56,7 +64,7 @@
         "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
         "sha256": "37b4a2cab24e202c0245551e69f328a930c3167d78f3c1c8f1088a7ce67ddaf9"
       },
-      "migration_state": "planned"
+      "migration_state": "renamed"
     },
     {
       "id": "db-ex",
@@ -64,10 +72,10 @@
       "legacy_display_name": "DB EX",
       "target_display_name": "EX DB",
       "repository_id": "1468638278",
-      "current_repository": "xzcode/db-ex",
+      "current_repository": "xzcode/ex-db",
       "target_repository": "xzcode/ex-db",
       "observed_default_branch": "master",
-      "rename_required": true,
+      "rename_required": false,
       "repository_aliases": [
         "xzcode/db-ex"
       ],
@@ -98,7 +106,7 @@
         "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
         "sha256": "dde578082cee32f92671dd5306a098bb3f3fa92ccd46455eb9328eec972de5cd"
       },
-      "migration_state": "planned"
+      "migration_state": "renamed"
     },
     {
       "id": "toolbox-ex",
@@ -106,10 +114,10 @@
       "legacy_display_name": "Toolbox EX",
       "target_display_name": "EX Toolbox",
       "repository_id": "1465103557",
-      "current_repository": "xzcode/toolbox-ex",
+      "current_repository": "xzcode/ex-toolbox",
       "target_repository": "xzcode/ex-toolbox",
       "observed_default_branch": "master",
-      "rename_required": true,
+      "rename_required": false,
       "repository_aliases": [
         "xzcode/toolbox-ex"
       ],
@@ -140,7 +148,7 @@
         "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
         "sha256": "73fdb53d817bb1d9cba1c72e68c42d8c7a99deea20b27f11d478951d4b22768c"
       },
-      "migration_state": "planned"
+      "migration_state": "renamed"
     },
     {
       "id": "diff-ex",
@@ -232,10 +240,10 @@
       "legacy_display_name": "Office EX",
       "target_display_name": "EX Office",
       "repository_id": "1469921872",
-      "current_repository": "xzcode/office-ex",
+      "current_repository": "xzcode/ex-office",
       "target_repository": "xzcode/ex-office",
       "observed_default_branch": "master",
-      "rename_required": true,
+      "rename_required": false,
       "repository_aliases": [
         "xzcode/office-ex"
       ],
@@ -266,7 +274,7 @@
         "commit": "7086bb1e6c74a72b023703cd52630376118e7777",
         "sha256": "e7ba773f4a4e8fd131f9702ac4b293986e134d5b9440542c03019234d555cd17"
       },
-      "migration_state": "planned"
+      "migration_state": "renamed"
     },
     {
       "id": "mail-ex",
@@ -442,10 +450,10 @@
       "legacy_display_name": "Design EX",
       "target_display_name": "EX Design",
       "repository_id": "1477306962",
-      "current_repository": "xzcode/design-ex",
+      "current_repository": "xzcode/ex-design",
       "target_repository": "xzcode/ex-design",
       "observed_default_branch": "master",
-      "rename_required": true,
+      "rename_required": false,
       "repository_aliases": [
         "xzcode/design-ex"
       ],
@@ -476,7 +484,7 @@
         "commit": "70ac6162242840d73bb19b1e3a26ebf819d4293f",
         "sha256": "055feb1b53a6ee7b3ee36ae187a0ee62395fe85817a43f712094aa4b365f4977"
       },
-      "migration_state": "planned"
+      "migration_state": "renamed"
     },
     {
       "id": "execvori-ex",

@@ -30,3 +30,7 @@ Record before/after repository ID, commit/ref, actual commands, passing/blocked 
 ## N2 execution attempt — 2026-12-01
 
 [Preflight and permission blocker](N2_PREFLIGHT.md) records the rejected Diff EX pilot and all fifteen repository observations. N2 is not complete; zero of thirteen repositories renamed. Registry migration states remain planned. Resume with an explicitly authorized Administration-write credential, fresh preflight and the same name-only patch/verification gates.
+
+## N2 reconciliation — 2026-12-02
+
+[Current verified status](N2_STATUS.md): six of thirteen repository moves are verified, seven remain pending, and two are unchanged. The 2026-12-01 preflight above is historical. Use the current registry for live repository names.
