@@ -64,3 +64,13 @@ class NamingTests(unittest.TestCase):
         index = validate(registry)
         self.assertEqual(index["xzcode/shell-ex"], "shell-ex")
         self.assertEqual(index["xzcode/ex-shell"], "shell-ex")
+
+    def test_pilot_identity_and_aliases(self):
+        index = validate(self.registry)
+        row = next(r for r in self.registry["entries"] if r["id"] == "execvori-ex")
+        self.assertEqual(row["target_display_name"], "EX Pilot")
+        self.assertEqual(row["target_repository"], "xzcode/ex-pilot")
+        self.assertEqual(row["current_repository"], "xzcode/execvori-ex")
+        self.assertEqual(row["asset"]["path"], "approved/v1.0/icons/execvori-ex/native.png")
+        for alias in ("ex pilot", "ex-pilot", "execvori ex", "ex execvori", "ex-execvori", "xzcode/ex-execvori"):
+            self.assertEqual(index[alias], "execvori-ex")

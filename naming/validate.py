@@ -20,7 +20,7 @@ def load_registry(root=ROOT):
 def aliases(row):
     repos = [row["current_repository"], row["target_repository"], *row.get("repository_aliases", [])]
     return {row["id"], row["legacy_display_name"], row["target_display_name"],
-            row["target_slug"], *repos, *(a.split("/")[-1] for a in repos)}
+            row["target_slug"], *row.get("name_aliases", []), *repos, *(a.split("/")[-1] for a in repos)}
 
 
 def validate(registry, root=ROOT):

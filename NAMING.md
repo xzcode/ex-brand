@@ -25,7 +25,7 @@ Decision: 2026-12-01. N1 establishes rules only, not permission for N2–N6.
 | Network EX | EX Network | network-ex | ex-network |
 | Battle EX | EX Battle | battle-ex | ex-battle |
 | Design EX | EX Design | design-ex | ex-design |
-| Execvori EX | EX Execvori | execvori-ex | ex-execvori |
+| Execvori EX | EX Pilot | execvori-ex | ex-pilot |
 | Network Core EX | EX Network Core | network-core-ex | ex-network-core |
 | EX Brand | EX Brand | ex-brand | ex-brand |
 | EX Zone | EX Zone | ex-zone | ex-zone |
@@ -64,3 +64,7 @@ The registry explicitly maps all twelve apps' old/new product, download, documen
     python3 naming/validate.py --lookup ex-shell
 
 N1 leaves external repositories, applications, website, DNS and releases untouched. Update observed/current repo and migration state only after verifying the repository ID and actual cutover. Permission and target-name lookup results are observations, not a guarantee of rename capability. Trademark clearance and asset licensing remain separate.
+
+## EX Pilot — 2026-12-02
+
+The owner approved EX Pilot in place of the previous Execvori EX name and proposed EX Execvori name. Target repository: xzcode/ex-pilot. The former proposed name/slug remains a lookup alias only, never a published repository. Keep the existing repository, stable product ID, asset path and hashes until the separately authorized cutover; N2 remains blocked on repository Administration write access.

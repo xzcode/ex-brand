@@ -12,7 +12,8 @@
     "checked_on": "2026-12-01",
     "all_current_repositories_resolved": true,
     "current_repository_admin_and_push_reported": true,
-    "target_lookup": "All 13 target names returned NOT_FOUND in the active connection; not a guarantee of availability or rename API authorization. Recheck at N2."
+    "target_lookup": "All 13 target names returned NOT_FOUND in the active connection; not a guarantee of availability or rename API authorization. Recheck at N2.",
+    "pilot_name_check": "2026-12-02: xzcode/ex-pilot and prior proposed xzcode/ex-execvori both returned NOT_FOUND; availability and Administration write access still require N2 verification."
   },
   "entries": [
     {
@@ -481,34 +482,34 @@
       "id": "execvori-ex",
       "kind": "application",
       "legacy_display_name": "Execvori EX",
-      "target_display_name": "EX Execvori",
+      "target_display_name": "EX Pilot",
       "repository_id": "1477618665",
       "current_repository": "xzcode/execvori-ex",
-      "target_repository": "xzcode/ex-execvori",
+      "target_repository": "xzcode/ex-pilot",
       "observed_default_branch": "master",
       "rename_required": true,
       "repository_aliases": [
         "xzcode/execvori-ex"
       ],
-      "target_slug": "ex-execvori",
-      "target_installer_stem": "EX-Execvori",
-      "website_product_slug": "ex-execvori",
+      "target_slug": "ex-pilot",
+      "target_installer_stem": "EX-Pilot",
+      "website_product_slug": "ex-pilot",
       "website_route_mappings": [
         {
           "legacy": "/products/execvori-ex/",
-          "target": "/products/ex-execvori/"
+          "target": "/products/ex-pilot/"
         },
         {
           "legacy": "/downloads/execvori-ex/",
-          "target": "/downloads/ex-execvori/"
+          "target": "/downloads/ex-pilot/"
         },
         {
           "legacy": "/docs/execvori-ex/",
-          "target": "/docs/ex-execvori/"
+          "target": "/docs/ex-pilot/"
         },
         {
           "legacy": "/products/execvori-ex/versions/",
-          "target": "/products/ex-execvori/versions/"
+          "target": "/products/ex-pilot/versions/"
         }
       ],
       "asset": {
@@ -517,7 +518,12 @@
         "commit": "70ac6162242840d73bb19b1e3a26ebf819d4293f",
         "sha256": "169f0865fc33f14599813f5a382b2337b9ae2d8cf6916a243b986b5c6e63adc3"
       },
-      "migration_state": "planned"
+      "migration_state": "planned",
+      "name_aliases": [
+        "EX Execvori",
+        "ex-execvori",
+        "xzcode/ex-execvori"
+      ]
     },
     {
       "id": "network-core-ex",

@@ -15,6 +15,7 @@ def validate_new_slug(slug):
     for row in registry['entries']:
         reserved.update((row['id'],row['target_slug'],row['current_repository'].split('/')[-1],row['target_repository'].split('/')[-1]))
         reserved.update(a.split('/')[-1] for a in row.get('repository_aliases',[]))
+        reserved.update(a.split('/')[-1].lower() for a in row.get('name_aliases',[]) if re.fullmatch(r'(?:xzcode/)?[a-z0-9-]+',a))
     if not re.fullmatch(r'ex-[a-z0-9]+(?:-[a-z0-9]+)*',slug) or slug.endswith('-ex'):
         raise ValueError('Use an unused canonical ex-product slug')
     if slug in reserved or (ROOT/'icons'/slug).exists() or (ROOT/'new-candidates'/slug).exists():

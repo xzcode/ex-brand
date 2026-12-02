@@ -22,7 +22,7 @@
 | Network EX | EX Network | network-ex → ex-network |
 | Battle EX | EX Battle | battle-ex → ex-battle |
 | Design EX | EX Design | design-ex → ex-design |
-| Execvori EX | EX Execvori | execvori-ex → ex-execvori |
+| Execvori EX | EX Pilot | execvori-ex → ex-pilot |
 | Network Core EX | EX Network Core | network-core-ex → ex-network-core |
 | EX Brand | EX Brand | ex-brand（不变） |
 | EX Zone | EX Zone | ex-zone（不变） |
@@ -40,3 +40,7 @@ N5 验证新旧产品、下载、文档及版本路径在英文、简中、繁�
 ## 验收与后续
 
 运行 python3 naming/validate.py 和 python3 -m unittest discover -s naming -p 'test_*.py'。新产品先查重、确认名称与图标，再纳入中央映射。N2–N6 另行推进。仓库管理权限和名称可用性须在 N2 复核；商标及授权决定不在本阶段。
+
+## EX Pilot — 2026-12-02
+
+用户确认原 Execvori EX 改为 EX Pilot；此前拟定的 EX Execvori / ex-execvori 不再作为正式目标，仅用于查询兼容。原仓库 execvori-ex、稳定产品 ID、素材路径和哈希保持不变；ex-pilot 是尚未生效的仓库目标，N2 权限阻塞仍待解除。
