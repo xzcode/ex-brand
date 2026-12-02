@@ -13,3 +13,7 @@ The canonical brand resource repository is xzcode/ex-brand. All current and futu
 ## Naming standard (N1)
 
 Read [NAMING.md](NAMING.md) and [naming/products.json](naming/products.json) before naming a new EX product or migrating a name. Display names use EX Product; new technical slugs use ex-product. Stable existing product IDs, aliases and pinned asset paths remain unchanged. N1 approval is not permission to rename repositories, change application identities, or deploy. Follow [migration gates](naming/MIGRATION.md) and the owner's stage-specific instructions. Run the naming validator when editing the registry. Never redesign artwork for a name change.
+
+## V2.0 design scope
+
+The owner approved a new visual direction for V2.0 on 2026-12-03. Read [the V2.0 scope](design/v2.0/SCOPE.md) before preparing formal assets. EX Vision is included as a new design requiring review. V1.0 production assets remain locked until the exact V2.0 reference is archived and the new standalone assets are approved; do not reinterpret already approved V2.0 icons or overwrite V1.0 artwork. The V1.0 new-product template applies only to V1.0.
