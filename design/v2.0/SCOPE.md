@@ -48,3 +48,7 @@ The owner selected the central recommended **Concept B** and confirmed the final
 ## Master logo V2.2 — final orbital design (2026-12-03)
 
 The owner approved the complete new standalone EX identity board after rejecting the compressed V2.1 wordmark. The primary mark is the silver-white E, blue/cyan-to-violet X and tilted orbital ring. Use the approved app tile, EX Zone lockup, ringless simple alternative and monochrome references as appropriate. The previous Concept B decision is historical and superseded for the master wordmark only. The current [master logo lock](MASTER_LOGO_LOCK.json) identifies the exact approved PNG and preserves its proportions. All 17 product/component icons remain unchanged. The existing V2.1 website assets remain installed; this approval does not deploy a replacement or authorize incidental product redesign. The original PNG was verified locally; archive it centrally and prepare reviewed standalone assets before rollout.
+
+## EX Diff — approved opposing-arrow icon revision 2.3
+
+On 2026-12-03 the owner approved a new standalone glossy blue-violet EX Diff tile referencing the earlier opposing-arrow glyph. Use the exact approved crop and its recorded derivatives in [the product-specific manifest](products/ex-diff/v2.3/manifest.json). This supersedes previous EX Diff product art only; preserve the other 16 component/product icons and the V2.2 master logo.

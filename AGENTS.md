@@ -21,3 +21,7 @@ The owner approved a new visual direction for V2.0 on 2026-12-03. Read [the V2.0
 ## Master logo approval (revision 2.2)
 
 The owner-approved orbital EX master logo in [MASTER_LOGO_LOCK.json](design/v2.0/MASTER_LOGO_LOCK.json) supersedes Concept B for master-logo use only. EX is the public brand. Preserve the primary ring, letterform proportions and approved variants; never squash or stretch a mark into an arbitrary website container. Retain the historical V2.1 web assets until a verified replacement is authorized. Do not change the 17 locked product/component icons or silently redesign them from a presentation. The source image is hash-verified; repository binary archival and standalone exports remain pending.
+
+## EX Diff product override — revision 2.3
+
+The owner explicitly approved the standalone EX Diff blue-violet icon with two opposing arrows and upper-right EX badge. The product-specific [manifest](design/v2.0/products/ex-diff/v2.3/manifest.json) supersedes earlier EX Diff artwork only. All other product icons and master marks remain locked; preserve historical assets and use the verified source derivative without redraw.

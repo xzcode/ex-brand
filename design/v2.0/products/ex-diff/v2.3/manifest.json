@@ -1,0 +1,47 @@
+{
+  "brand": "EX",
+  "product": "ex-diff",
+  "stable_product_id": "diff-ex",
+  "revision": "2.3",
+  "approved_on": "2026-12-03",
+  "reference": {
+    "original_filename": "藍紫光澤_ex_雙向箭頭圖示.png",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1515620,
+    "sha256": "622a733f5003f1c2765edc5c32f8a25db1b4f12c271599dc88b25c75a59823e2",
+    "archive_status": "exact original and full-resolution derivatives verified in conversation asset kit; original PNG not yet in Git"
+  },
+  "derivation": {
+    "crop_xyxy": [
+      189,
+      171,
+      1057,
+      1052
+    ],
+    "method": "extract the original blue-violet rounded tile using its visible outline; remove exterior background, preserve upper-right EX badge, opposing arrows, diagonal highlight; centered transparent square; no redraw or stretching",
+    "transfer_resolution": [
+      384,
+      384
+    ],
+    "transfer_format": "WebP lossy RGB with alpha; SHA-256 verified",
+    "note": "Exports above 384px are interpolated from the verified transfer derivative, not native high-resolution originals."
+  },
+  "files": {
+    "1024.png": "9c373e73799a0fceae68fbd0fe5a47011d5924b08591bd6b677b2cf675153038",
+    "128.png": "aa9335df9a6bcfec72fd2fe70cd5c28ce5d7378a47894f5130c99c91770297c4",
+    "16.png": "930ab14c82fa87e12a564b12f0b27873bfd6bd93ba4d8de885296a2880ab832b",
+    "24.png": "cda4365a2cda16b43c5e1d26f3831c08b7a6f4d1e6781725b5a0237f3090f630",
+    "256.png": "f2e9f4da9e970eaaccc44f1bacaeb60dfb2a174f79dc55dcb2d9f53b2f9a9524",
+    "32.png": "6a568f3166ae0cd749df57d316f1a790fcec670a56cbe1e177ef54d77ba3b2c3",
+    "48.png": "a08f227a4ffd8e2c7b7a7794103b99d8ae64c0e1cb824976b77f47b92555b020",
+    "512.png": "5de49e6b76c7af8b0b563af48a1c117ac4f0d8ea4baae65c98d732cfd91143fe",
+    "64.png": "7b1da8e50d9e91faff6d25c16f331a0c7e390d443c93484b95e2147e8d0367e9",
+    "approved-derived.webp": "6d291423a882ec5d28f799dc163b3eb1f9ac844030233c3a1d045a7be021f5bd",
+    "ex-diff.png": "b47680ab1639cb81698cebc283ccc022cad5b81d0beecebf46c347b572166a22",
+    "ex-diff.webp": "6d067586470e840173dfd9acc40f0a1d4ddd5a402f0b619461af17d927fd2e22",
+    "icon.icns": "d69d1dac6d0a32cf21372ef230fc444caf85b80ef5181aff5ca3b4aa86d09632",
+    "icon.ico": "1c06c313108a7ed2e7f06effbda7aa4a13e0ef7397b6249e6655007ccd99640b",
+    "native.png": "35b585faeaacb10722e8223e4316841cba81643c3accecb6b45cc63f650b4bb2"
+  }
+}

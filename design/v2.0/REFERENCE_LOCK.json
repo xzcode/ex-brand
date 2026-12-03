@@ -31,5 +31,13 @@
   ],
   "review_record": "design/v2.0/EXPORT_REVIEW.json",
   "master_logo_revision": "2.2",
-  "master_logo_record": "design/v2.0/MASTER_LOGO_LOCK.json"
+  "master_logo_record": "design/v2.0/MASTER_LOGO_LOCK.json",
+  "product_overrides": {
+    "ex-diff": {
+      "revision": "2.3",
+      "manifest": "design/v2.0/products/ex-diff/v2.3/manifest.json",
+      "source_sha256": "622a733f5003f1c2765edc5c32f8a25db1b4f12c271599dc88b25c75a59823e2",
+      "scope": "EX Diff only; approved opposing arrows and upper-right EX badge"
+    }
+  }
 }
