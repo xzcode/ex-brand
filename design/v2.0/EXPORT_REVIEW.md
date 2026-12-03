@@ -13,3 +13,7 @@ The 1024px files are raster-derived upscales, not newly drawn native-HD assets. 
 ## Next gate
 
 Archive the exact reference PNGs and verified individual assets centrally; review all sizes and platform appearance, then apply the same pinned assets to product repositories and EX Zone. Do not independently regenerate any product icon, change the selected visual designs, or invent a native-HD source.
+
+## Subsequent owner-approved master logo revision
+
+The master logo in this historical review package is superseded by the approved Concept B. See [MASTER_LOGO_LOCK.json](MASTER_LOGO_LOCK.json). The 17 product/component icons remain unchanged; update the master wordmark and derived website/favicon assets before promoting the kit. Original package hashes remain historical and must not be changed.

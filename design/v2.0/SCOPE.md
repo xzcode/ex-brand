@@ -40,3 +40,7 @@ Also cover the EX master wordmark, EX Zone website/favicon and the three EX Offi
 - Acceptance: verify visual consistency at full size and 16/32/64 px, light/dark backgrounds, transparent PNG and platform formats; record source and hashes when approved.
 
 No current application source, website deployment, or approved V1.0 image is changed by this scope record.
+
+## Final master logo decision (2026-12-03)
+
+The owner selected the central recommended **Concept B** and confirmed the final EX presentation. Public master brand: **EX**; EX Zone is the website, EX Series the product family, and EX Brand the asset repository. See [MASTER_LOGO_LOCK.json](MASTER_LOGO_LOCK.json) for the exact source and confirmation-preview hashes. This decision changes only the master wordmark and its website/favicon derivatives. Preserve the previously approved 17 product/component designs, including EX Vision, even though the latest illustrative presentation omits Vision. Retain the previous export kit as historical; regenerate only master-logo-dependent files from the selected reference, then verify the complete updated kit before rollout. No production asset or deployed website was changed by this decision.
