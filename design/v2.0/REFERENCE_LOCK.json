@@ -34,10 +34,11 @@
   "master_logo_record": "design/v2.0/MASTER_LOGO_LOCK.json",
   "product_overrides": {
     "ex-diff": {
-      "revision": "2.3",
-      "manifest": "design/v2.0/products/ex-diff/v2.3/manifest.json",
-      "source_sha256": "622a733f5003f1c2765edc5c32f8a25db1b4f12c271599dc88b25c75a59823e2",
-      "scope": "EX Diff only; approved opposing arrows and upper-right EX badge"
+      "revision": "2.4",
+      "manifest": "design/v2.0/products/ex-diff/v2.4/manifest.json",
+      "source_sha256": "50a95e0518826ecd3bebed19c9893f99a1a2e1927db16ebb21dde2495ec26e12",
+      "scope": "Correct the EX Diff upper-right corner panel to match the current badge-free family while retaining approved arrows."
     }
-  }
+  },
+  "application_rollout": "design/v2.0/rollout/v2.4/manifest.json"
 }
