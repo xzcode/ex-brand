@@ -1,10 +1,10 @@
 # EX Brand V2.0 — formal design scope / 正式设计范围
 
-Status: owner approved the V2.0 visual direction on 2026-12-03; production asset preparation and rollout are pending. The existing V1.0 artwork remains the installed baseline until the new individual assets are reviewed and approved.
+Status: owner approved the V2.0 visual direction on 2026-12-03; the reference-derived standalone export review kit is complete; central binary archival and production rollout are pending. See [EXPORT_REVIEW.md](EXPORT_REVIEW.md). The existing V1.0 artwork remains the installed baseline until the new individual assets are reviewed and approved.
 
 ## Approved visual baseline
 
-Use the final owner-approved board from the EX Zone design discussion (generated reference: `ex_brand_v2.0_生產力生態海報.png`). The selected image has been inspected and its original bytes checksum-recorded in [REFERENCE_LOCK.json](REFERENCE_LOCK.json). The original binaries are not yet committed; archive both exact PNGs before production. Use the earlier approved board for the existing products and the separately approved abstract-camera reference for EX Vision only. Do not substitute an earlier board or regenerate the full series.
+Use the final owner-approved board from the EX Zone design discussion (generated reference: `ex_brand_v2.0_生產力生態海報.png`). The selected image has been inspected and its original bytes checksum-recorded in [REFERENCE_LOCK.json](REFERENCE_LOCK.json). Both exact PNGs are verified and archived in the downloadable review kit. They are not yet committed; archive both exact PNGs in the central repository before production. Use the earlier approved board for the existing products and the separately approved abstract-camera reference for EX Vision only. Do not substitute an earlier board or regenerate the full series.
 
 Retain the silver-white E and blue X master mark, unified rounded tile, restrained dimensional glyph and lower-right diagonal accent treatment. EX Pilot retains the crystalline star with tilted planetary orbit; EX Battle the shield/lightning/orbit; EX Design the paintbrush; EX Office and its W/X/P companion icons follow the final approved board. Preserve the approved shapes, proportions, palette and highlights of all existing designs. V1.0 asset paths and hashes remain immutable.
 

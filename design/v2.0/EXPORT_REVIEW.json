@@ -1,0 +1,331 @@
+{
+  "schema": 1,
+  "brand_version": "2.0",
+  "date": "2026-12-03",
+  "status": "reference-derived-export-review-ready",
+  "production_rollout": false,
+  "binary_files_in_repository": false,
+  "bundle": {
+    "filename": "ex-brand-v2.0-review-kit.zip",
+    "bytes": 57220041,
+    "files": 476,
+    "sha256": "79ad9a9a0fde7519d09fc58c4df87883303a89158f74ae21cd20317dfc686806",
+    "manifest_sha256": "741e5cf16397c0f75030a7ab576f51e73a5c44952bbda9974eaeb64d439912e7",
+    "file_inventory_sha256": "df95d1c473a4202969241082b7f117ce836d6f0a9da50b611f72413ba6086733",
+    "build_script_sha256": "b02c3ba7456b9b9e713cf78932d128f5bf0ad4e552f47900e7c05fa7705cf1d9",
+    "verify_script_sha256": "533bac679bb7e2aa7df5ac4844bae9e7553204b12b47bf53859e91cf4dbb8405"
+  },
+  "verification": {
+    "references": 2,
+    "products": 17,
+    "png": 382,
+    "ico": 19,
+    "icns": 18,
+    "android_xml": 34,
+    "ios_catalog": 17,
+    "zip_integrity": "pass",
+    "installed_platform_checks": "pending"
+  },
+  "reference_hashes": {
+    "family": "0d0f7d63e29309e09bb41258e06368f28d952d6144d4a741edd9cc01f0d205fe",
+    "vision": "e30729448296505949ebb37085a393e201c0f62631d2a3995aab47a96243398d"
+  },
+  "products": {
+    "ex-shell": {
+      "name": "EX Shell",
+      "reference": "family",
+      "crop_xyxy": [
+        61,
+        205,
+        212,
+        354
+      ],
+      "corner_radius_px": 37,
+      "native_dimensions": [
+        151,
+        149
+      ],
+      "native_sha256": "7aa328eef53f20740a28b2c1f19a7ba009d0869b5d6d226a5b509138706130c1"
+    },
+    "ex-db": {
+      "name": "EX DB",
+      "reference": "family",
+      "crop_xyxy": [
+        258,
+        205,
+        410,
+        354
+      ],
+      "corner_radius_px": 37,
+      "native_dimensions": [
+        152,
+        149
+      ],
+      "native_sha256": "bd3e6011f9133a13d3585e0ce176bde2610d58deb476b804539de2acd2c832b8"
+    },
+    "ex-toolbox": {
+      "name": "EX Toolbox",
+      "reference": "family",
+      "crop_xyxy": [
+        454,
+        205,
+        609,
+        354
+      ],
+      "corner_radius_px": 38,
+      "native_dimensions": [
+        155,
+        149
+      ],
+      "native_sha256": "1302ea92132125ed0d273e739e1d27a3af6483e3308b019a14888e96703ff702"
+    },
+    "ex-diff": {
+      "name": "EX Diff",
+      "reference": "family",
+      "crop_xyxy": [
+        653,
+        205,
+        805,
+        354
+      ],
+      "corner_radius_px": 37,
+      "native_dimensions": [
+        152,
+        149
+      ],
+      "native_sha256": "acc5c16889b3cc8155b86d9b20b48e58f39d779bb4327429db3fd75389d7893b"
+    },
+    "ex-cdc": {
+      "name": "EX CDC",
+      "reference": "family",
+      "crop_xyxy": [
+        848,
+        205,
+        1001,
+        354
+      ],
+      "corner_radius_px": 37,
+      "native_dimensions": [
+        153,
+        149
+      ],
+      "native_sha256": "b46e2acddb27fcf6401aeb07da68a8d94fe33e8dee3f5e800f74b0a0350a0f8c"
+    },
+    "ex-office": {
+      "name": "EX Office",
+      "reference": "family",
+      "crop_xyxy": [
+        1042,
+        205,
+        1194,
+        354
+      ],
+      "corner_radius_px": 37,
+      "native_dimensions": [
+        152,
+        149
+      ],
+      "native_sha256": "653afc2733bbe6ba1dcf9770a24695bcb10b1dd8181e9bd7dc69ff23fa22d6b1"
+    },
+    "ex-mail": {
+      "name": "EX Mail",
+      "reference": "family",
+      "crop_xyxy": [
+        1237,
+        205,
+        1390,
+        354
+      ],
+      "corner_radius_px": 37,
+      "native_dimensions": [
+        153,
+        149
+      ],
+      "native_sha256": "8c496d4ca305af63d3717b4ac87fc800f83c2278b2f403d52d7f2dc1109d8767"
+    },
+    "ex-remote": {
+      "name": "EX Remote",
+      "reference": "family",
+      "crop_xyxy": [
+        61,
+        468,
+        221,
+        625
+      ],
+      "corner_radius_px": 39,
+      "native_dimensions": [
+        160,
+        157
+      ],
+      "native_sha256": "43a039d804605b3f4c250eb236e15bc230e27e011339ad10148895127709d6f8"
+    },
+    "ex-network": {
+      "name": "EX Network",
+      "reference": "family",
+      "crop_xyxy": [
+        270,
+        468,
+        432,
+        625
+      ],
+      "corner_radius_px": 39,
+      "native_dimensions": [
+        162,
+        157
+      ],
+      "native_sha256": "e3478d8bc664723ea85c0dae82a13fa1364467c89b7d1c0c51f5b8030aa3f464"
+    },
+    "ex-battle": {
+      "name": "EX Battle",
+      "reference": "family",
+      "crop_xyxy": [
+        478,
+        468,
+        659,
+        631
+      ],
+      "corner_radius_px": 41,
+      "native_dimensions": [
+        181,
+        163
+      ],
+      "native_sha256": "dc8a654f31c9c723cc2c21e46f5a47cf373f54e36fd24df83fc020e2dff20aed"
+    },
+    "ex-design": {
+      "name": "EX Design",
+      "reference": "family",
+      "crop_xyxy": [
+        705,
+        468,
+        883,
+        631
+      ],
+      "corner_radius_px": 41,
+      "native_dimensions": [
+        178,
+        163
+      ],
+      "native_sha256": "90a8c9b2b5223eccaf4afd0530dc22ae6480907b2723cb69ca575e07d99df75b"
+    },
+    "ex-pilot": {
+      "name": "EX Pilot",
+      "reference": "family",
+      "crop_xyxy": [
+        933,
+        468,
+        1118,
+        631
+      ],
+      "corner_radius_px": 42,
+      "native_dimensions": [
+        185,
+        163
+      ],
+      "native_sha256": "fb4564577bdfc34f42b0190737161dc09d504f401acd6d94cdf2ceade11a9104"
+    },
+    "ex-network-core": {
+      "name": "EX Network Core",
+      "reference": "family",
+      "crop_xyxy": [
+        1180,
+        468,
+        1355,
+        627
+      ],
+      "corner_radius_px": 40,
+      "native_dimensions": [
+        175,
+        159
+      ],
+      "native_sha256": "f4b91bae29084b25fbf8e7b6a31307fbba62567dfb753f491bad41318cb6a7a3"
+    },
+    "ex-vision": {
+      "name": "EX Vision",
+      "reference": "vision",
+      "crop_xyxy": [
+        1245,
+        438,
+        1410,
+        586
+      ],
+      "corner_radius_px": 37,
+      "native_dimensions": [
+        165,
+        148
+      ],
+      "native_sha256": "572bb478afc8b49068c69f8a549634e3b49289d40005dec75d8c7f4cb401bfe4"
+    },
+    "ex-word": {
+      "name": "EX Word",
+      "reference": "family",
+      "crop_xyxy": [
+        618,
+        812,
+        729,
+        916
+      ],
+      "corner_radius_px": 27,
+      "native_dimensions": [
+        111,
+        104
+      ],
+      "native_sha256": "8103f3a6f7bbcf613769f8884b96338bbaa20ab622ce77999ec25fe8d491dd7d"
+    },
+    "ex-excel": {
+      "name": "EX Excel",
+      "reference": "family",
+      "crop_xyxy": [
+        821,
+        812,
+        932,
+        916
+      ],
+      "corner_radius_px": 27,
+      "native_dimensions": [
+        111,
+        104
+      ],
+      "native_sha256": "aaeb69c94e69b977c1b50217d901284de75d2bd2aaad3997c6fa6f0e2ff5a135"
+    },
+    "ex-powerpoint": {
+      "name": "EX PowerPoint",
+      "reference": "family",
+      "crop_xyxy": [
+        1024,
+        812,
+        1135,
+        916
+      ],
+      "corner_radius_px": 27,
+      "native_dimensions": [
+        111,
+        104
+      ],
+      "native_sha256": "d3a7ce6a00008e8dddd5ef01aad6ea7097eb7e86a730647b0f4ab948fa5d2051"
+    }
+  },
+  "wordmark": {
+    "reference": "family",
+    "crop_xyxy": [
+      368,
+      32,
+      610,
+      140
+    ],
+    "native_dimensions": [
+      224,
+      92
+    ],
+    "native_sha256": "4f5e37f1f7a776366361ec96c9656cdffa3acecddb95634ee8c9a70c1a0ac04c"
+  },
+  "previews": {
+    "review/dark.png": "ac6a56c87883865b143d190d75eb6d6f5c9e344f7d05902c3053b7053dfb001c",
+    "review/light.png": "033db6c65ba98a9bd09c174df07c741b16e42664966a5ac845fb88ff1584325e"
+  },
+  "limitations": [
+    "Original source boards are 1448x1086; higher resolutions are resampled, not native HD.",
+    "EX Zone/favicon is a derivative of the selected wordmark, not a separately approved tile.",
+    "Reference images, platform exports and scripts are contained in the downloadable review kit, not yet stored in this Git repository.",
+    "No production repository or V1.0 artwork modified."
+  ]
+}
