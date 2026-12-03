@@ -1,0 +1,3 @@
+# EX orbital identity — website assets V2.2
+
+The header uses the approved app-tile variant, directly cropped from the owner-approved source board (exact source digest and crop coordinates in manifest.json). The original proportions are retained. Includes website tile and favicon/touch/social derivatives, not a newly generated icon or native-HD redraw. The V2.1 product/component icon archive remains authoritative for all 17 product and component icons. Prior master-logo revisions remain historical. The separate primary wordmark, monochrome assets, full platform assets and original board Git binary archive are not claimed complete.

@@ -40,5 +40,11 @@
     "This approval is for the master brand design; no website code, installed application icons or deployment is changed."
   ],
   "archive_status": "exact source PNG verified in current working container; Git binary archival pending",
-  "next_gate": "Archive exact PNG, produce standalone primary and alternative transparent assets plus icon variants; compare against source and verify small-size/contrast behavior before replacing the website."
+  "next_gate": "Archive exact PNG, produce standalone primary and alternative transparent assets plus icon variants; compare against source and verify small-size/contrast behavior before replacing the website.",
+  "web_tile": {
+    "state": "verified web exports archived; website integration in separate EX Zone commit",
+    "directory": "design/v2.0/web/v2.2",
+    "manifest": "design/v2.0/web/v2.2/manifest.json",
+    "note": "Approved square app-tile derivative at intrinsic aspect ratio. Standalone primary wordmark, full native platform exports and original source PNG Git archival remain pending."
+  }
 }
