@@ -1,0 +1,31 @@
+{
+  "brand_version": "2.0",
+  "approved_on": "2026-12-03",
+  "status": "visual-references-approved-production-exports-pending",
+  "binary_archive_status": "pending",
+  "references": [
+    {
+      "role": "existing-product-icons-and-wordmark",
+      "original_filename": "ex_brand_v2.0_生產力生態海報.png",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 1801882,
+      "sha256": "0d0f7d63e29309e09bb41258e06368f28d952d6144d4a741edd9cc01f0d205fe",
+      "planned_archive_path": "design/v2.0/references/approved-family-board.png"
+    },
+    {
+      "role": "EX Vision abstract-camera icon only",
+      "original_filename": "ex品牌v2.0_视觉监控图标更新.png",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 1788607,
+      "sha256": "e30729448296505949ebb37085a393e201c0f62631d2a3995aab47a96243398d",
+      "planned_archive_path": "design/v2.0/references/approved-vision-board.png"
+    }
+  ],
+  "rules": [
+    "Preserve exact approved reference bytes; no substitution.",
+    "Use the existing family board for existing products; use the final abstract-camera board for EX Vision only.",
+    "V1.0 installed artwork remains unchanged until verified V2.0 standalone exports are approved."
+  ]
+}

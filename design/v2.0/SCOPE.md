@@ -4,7 +4,7 @@ Status: owner approved the V2.0 visual direction on 2026-12-03; production asset
 
 ## Approved visual baseline
 
-Use the final owner-approved board from the EX Zone design discussion (generated reference: `ex_brand_v2.0_生產力生態海報.png`). Its original binary has not yet been archived or checksum-verified in this repository. Recover and archive the exact selected image before production; do not substitute an earlier board or regenerate the full series.
+Use the final owner-approved board from the EX Zone design discussion (generated reference: `ex_brand_v2.0_生產力生態海報.png`). The selected image has been inspected and its original bytes checksum-recorded in [REFERENCE_LOCK.json](REFERENCE_LOCK.json). The original binaries are not yet committed; archive both exact PNGs before production. Use the earlier approved board for the existing products and the separately approved abstract-camera reference for EX Vision only. Do not substitute an earlier board or regenerate the full series.
 
 Retain the silver-white E and blue X master mark, unified rounded tile, restrained dimensional glyph and lower-right diagonal accent treatment. EX Pilot retains the crystalline star with tilted planetary orbit; EX Battle the shield/lightning/orbit; EX Design the paintbrush; EX Office and its W/X/P companion icons follow the final approved board. Preserve the approved shapes, proportions, palette and highlights of all existing designs. V1.0 asset paths and hashes remain immutable.
 
@@ -25,18 +25,18 @@ Retain the silver-white E and blue X master mark, unified rounded tile, restrain
 | EX Design | xzcode/ex-design | Approved reference |
 | EX Pilot | xzcode/ex-pilot | Approved reference |
 | EX Network Core | xzcode/ex-network-core | Approved reference |
-| **EX Vision** | **xzcode/ex-vision** | **New product — design and review required** |
+| **EX Vision** | **xzcode/ex-vision** | **Approved abstract-camera reference** |
 
 Also cover the EX master wordmark, EX Zone website/favicon and the three EX Office component icons (EX Word, EX Excel and EX PowerPoint). The component names here follow the existing approved reference and are not claims of affiliation with Microsoft.
 
-## EX Vision — new product (2026-12-03)
+## EX Vision — approved design (2026-12-03)
 
 - Display name: EX Vision.
 - Technical slug: ex-vision.
 - Verified repository: [xzcode/ex-vision](https://github.com/xzcode/ex-vision), GitHub repository ID `1480831982`, default branch `master`.
 - Product positioning, sourced from the repository README: independently deployable video management and network recording platform; IP cameras, live viewing, recording, synchronized playback and MP4 export. 中文：视频管理与网络录像平台。
-- Proposed icon (not yet approved): a simplified camera lens/aperture in the same V2.0 rounded tile and lower-right diagonal accent system. Distinguish it from EX Remote's monitor and EX Pilot's orbital star. Suggested palette: cool cyan/slate or another approved family selected during review; no color or glyph is finalized yet.
-- Include EX Vision in the first V2.0 formal review board, standalone icon export inventory, and later website/product rollout. Do not publish a guessed placeholder, add it to the immutable V1.0 production asset registry, or claim approved asset hashes before the actual artwork is reviewed.
+- Owner-approved icon: the simplified flat/abstract surveillance camera in `ex品牌v2.0_视觉监控图标更新.png`, identified by its visible lens, geometric housing and mounting arm. Preserve the cyan-blue rounded tile, light camera glyph and lower-right diagonal two-tone accent. Do not substitute the earlier lens-only or realistic 3D camera design. The reference lock identifies the exact selected PNG. Use this board for EX Vision only; its incidental changes to other icons are not approved replacements.
+- Include EX Vision in the V2.0 standalone icon export inventory and later website/product rollout. Do not publish a guessed placeholder or add it to the immutable V1.0 production asset registry. Individual production exports still require verification against the approved references.
 - Acceptance: verify visual consistency at full size and 16/32/64 px, light/dark backgrounds, transparent PNG and platform formats; record source and hashes when approved.
 
 No current application source, website deployment, or approved V1.0 image is changed by this scope record.

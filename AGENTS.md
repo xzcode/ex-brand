@@ -16,4 +16,4 @@ Read [NAMING.md](NAMING.md) and [naming/products.json](naming/products.json) bef
 
 ## V2.0 design scope
 
-The owner approved a new visual direction for V2.0 on 2026-12-03. Read [the V2.0 scope](design/v2.0/SCOPE.md) before preparing formal assets. EX Vision is included as a new design requiring review. V1.0 production assets remain locked until the exact V2.0 reference is archived and the new standalone assets are approved; do not reinterpret already approved V2.0 icons or overwrite V1.0 artwork. The V1.0 new-product template applies only to V1.0.
+The owner approved a new visual direction for V2.0 on 2026-12-03. Read [the V2.0 scope](design/v2.0/SCOPE.md) before preparing formal assets. EX Vision's abstract-camera design is owner-approved; consult the exact reference hashes in [REFERENCE_LOCK.json](design/v2.0/REFERENCE_LOCK.json). V1.0 production assets remain locked until the exact V2.0 reference is archived and the new standalone assets are approved; do not reinterpret already approved V2.0 icons or overwrite V1.0 artwork. The V1.0 new-product template applies only to V1.0.
