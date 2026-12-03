@@ -17,3 +17,5 @@ Archive the exact reference PNGs and verified individual assets centrally; revie
 ## Subsequent owner-approved master logo revision
 
 The master logo in this historical review package is superseded by the approved Concept B. See [MASTER_LOGO_LOCK.json](MASTER_LOGO_LOCK.json). The 17 product/component icons remain unchanged; update the master wordmark and derived website/favicon assets before promoting the kit. Original package hashes remain historical and must not be changed.
+
+The master logo was subsequently redesigned and approved as revision 2.2 on 2026-12-03. See the current [master logo lock](MASTER_LOGO_LOCK.json); prior wordmark exports remain historical. Product/component icon exports are not superseded.

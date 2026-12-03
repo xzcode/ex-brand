@@ -1,0 +1,33 @@
+{
+  "brand": "EX",
+  "revision": "2.1",
+  "status": "owner-approved-design; production-exports-pending",
+  "approved_on": "2026-12-03",
+  "selected_concept": "Concept B (center, Recommended Direction)",
+  "source": {
+    "filename": "ex_品牌標誌探索提案.png",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 1512180,
+    "sha256": "e790840d4beb82257dd12341c52f19774a4b244b9bb6636397aaae8ab54e9184",
+    "planned_archive_path": "design/v2.0/references/approved-master-logo-concept-b.png"
+  },
+  "confirmation_preview": {
+    "filename": "ex_v2.0_未來產品生態系統.png",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 1800527,
+    "sha256": "6fdaa34ec46fbe7250f4bb1c632b55259e536c0980e14a698a679ece4e3b3f4c",
+    "planned_archive_path": "design/v2.0/references/approved-master-logo-presentation.png"
+  },
+  "source_priority": "Use the selected Concept B geometry from the center of the concept sheet for standalone master-logo exports. The final presentation confirms the direction and the public brand name EX, not a license to substitute incidental redraws of product icons.",
+  "unchanged": [
+    "All seventeen product/component designs, including EX Vision; use the earlier locked family and Vision sources.",
+    "Product names, stable identifiers and repository names.",
+    "Installed V1.0 assets until verified exports are ready for rollout."
+  ],
+  "superseded": [
+    "Only the earlier V2.0 wordmark and EX Zone/favicon derivatives in the previous review kit. Retain the historical kit and checksums; do not promote it as the final complete kit."
+  ],
+  "archive_status": "source PNG hashes verified locally; repository binary archival pending"
+}

@@ -1,33 +1,44 @@
 {
   "brand": "EX",
-  "revision": "2.1",
-  "status": "owner-approved-design; production-exports-pending",
+  "revision": "2.2",
   "approved_on": "2026-12-03",
-  "selected_concept": "Concept B (center, Recommended Direction)",
+  "status": "owner-approved-design; standalone-exports-and-rollout-pending",
+  "supersedes": {
+    "revision": "2.1",
+    "historical_record": "design/v2.0/history/MASTER_LOGO_LOCK.v2.1.json",
+    "previous_web_archive": "aa4dc9e56a589e88ebd03ffe4fd0323d9a6d2f80"
+  },
   "source": {
-    "filename": "ex_品牌標誌探索提案.png",
-    "width": 1448,
-    "height": 1086,
-    "bytes": 1512180,
-    "sha256": "e790840d4beb82257dd12341c52f19774a4b244b9bb6636397aaae8ab54e9184",
-    "planned_archive_path": "design/v2.0/references/approved-master-logo-concept-b.png"
+    "filename": "a_polished_high_detail_brand_identity_and_logo_de.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1729829,
+    "sha256": "58d58064ec78388482b96dae787564c5b6702c3f73e11312ea8715a57e4330c6",
+    "planned_archive_path": "design/v2.0/references/approved-master-logo-v2.2.png"
   },
-  "confirmation_preview": {
-    "filename": "ex_v2.0_未來產品生態系統.png",
-    "width": 1448,
-    "height": 1086,
-    "bytes": 1800527,
-    "sha256": "6fdaa34ec46fbe7250f4bb1c632b55259e536c0980e14a698a679ece4e3b3f4c",
-    "planned_archive_path": "design/v2.0/references/approved-master-logo-presentation.png"
+  "identity": {
+    "primary": "Silver-white E and blue/cyan-to-violet X with one continuous tilted orbital ring; retain the selected silhouette and proportions",
+    "application_icon": "Rounded navy square with the complete orbital EX mark, as shown on the approved board",
+    "website_lockup": "Complete orbital EX mark paired with EX Zone; keep lettering readable and never compress the mark",
+    "alternative": "The ringless Simple variant shown on the approved board may be used where required by small sizes; it is not the primary mark",
+    "monochrome": "Use the approved single-color variants as the reference for light/dark usage"
   },
-  "source_priority": "Use the selected Concept B geometry from the center of the concept sheet for standalone master-logo exports. The final presentation confirms the direction and the public brand name EX, not a license to substitute incidental redraws of product icons.",
-  "unchanged": [
-    "All seventeen product/component designs, including EX Vision; use the earlier locked family and Vision sources.",
-    "Product names, stable identifiers and repository names.",
-    "Installed V1.0 assets until verified exports are ready for rollout."
+  "palette_from_board": {
+    "blue": "#0A84FF",
+    "cyan": "#00E5FF",
+    "purple": "#8B5CFF",
+    "silver": "#E6EEFF",
+    "dark": "#0B1220"
+  },
+  "constraints": [
+    "The public master brand is EX, not EX Brand or EX Zone.",
+    "Do not redraw or replace any of the 17 approved product/component icons, including EX Vision.",
+    "Do not distort, crop away or compress the primary orbit or wordmark to fit a header; use intrinsic aspect ratio and clear space.",
+    "Do not claim native-HD, SVG or pixel-perfect export readiness until the standalone artwork is produced and inspected.",
+    "The approved board is authoritative for geometry; the presentation background is not part of the standalone logo.",
+    "Keep the prior V2.1 web assets and manifest as historical/installed assets until an authorized replacement is verified.",
+    "This approval is for the master brand design; no website code, installed application icons or deployment is changed."
   ],
-  "superseded": [
-    "Only the earlier V2.0 wordmark and EX Zone/favicon derivatives in the previous review kit. Retain the historical kit and checksums; do not promote it as the final complete kit."
-  ],
-  "archive_status": "source PNG hashes verified locally; repository binary archival pending"
+  "archive_status": "exact source PNG verified in current working container; Git binary archival pending",
+  "next_gate": "Archive exact PNG, produce standalone primary and alternative transparent assets plus icon variants; compare against source and verify small-size/contrast behavior before replacing the website."
 }

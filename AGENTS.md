@@ -18,6 +18,6 @@ Read [NAMING.md](NAMING.md) and [naming/products.json](naming/products.json) bef
 
 The owner approved a new visual direction for V2.0 on 2026-12-03. Read [the V2.0 scope](design/v2.0/SCOPE.md) before preparing formal assets. EX Vision's abstract-camera design is owner-approved; consult the exact reference hashes in [REFERENCE_LOCK.json](design/v2.0/REFERENCE_LOCK.json). V1.0 production assets remain locked until the exact V2.0 reference is archived and the new standalone assets are approved; do not reinterpret already approved V2.0 icons or overwrite V1.0 artwork. The V1.0 new-product template applies only to V1.0.
 
-## Master logo approval
+## Master logo approval (revision 2.2)
 
-Use the selected Concept B specified in [MASTER_LOGO_LOCK.json](design/v2.0/MASTER_LOGO_LOCK.json) for the revised EX master wordmark. EX is the public brand. Do not regenerate the approved product icons from the latest presentation; preserve the locked earlier family and EX Vision sources. The old V2.0 review package's wordmark/website derivatives need replacement and verification before rollout.
+The owner-approved orbital EX master logo in [MASTER_LOGO_LOCK.json](design/v2.0/MASTER_LOGO_LOCK.json) supersedes Concept B for master-logo use only. EX is the public brand. Preserve the primary ring, letterform proportions and approved variants; never squash or stretch a mark into an arbitrary website container. Retain the historical V2.1 web assets until a verified replacement is authorized. Do not change the 17 locked product/component icons or silently redesign them from a presentation. The source image is hash-verified; repository binary archival and standalone exports remain pending.

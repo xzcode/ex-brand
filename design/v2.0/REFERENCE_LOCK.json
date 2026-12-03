@@ -1,7 +1,7 @@
 {
   "brand_version": "2.0",
   "approved_on": "2026-12-03",
-  "status": "products-and-revised-master-logo-approved; updated-export-kit-pending",
+  "status": "product-icons-and-new-orbital-master-logo-approved; standalone-master-exports-pending",
   "binary_archive_status": "exact-originals-verified-in-review-kit; repository-binary-archive-pending",
   "references": [
     {
@@ -27,9 +27,9 @@
     "Preserve exact approved reference bytes; no substitution.",
     "Use the existing family board for existing products; use the final abstract-camera board for EX Vision only.",
     "V1.0 installed artwork remains unchanged until verified V2.0 standalone exports are approved.",
-    "For the master logo only, the owner-approved Concept B in MASTER_LOGO_LOCK.json supersedes the earlier family-board wordmark. The family and Vision icon sources remain authoritative."
+    "Only the EX master logo is superseded by the owner-approved V2.2 orbital design in MASTER_LOGO_LOCK.json. Existing family and Vision product icon sources remain authoritative; do not change them."
   ],
   "review_record": "design/v2.0/EXPORT_REVIEW.json",
-  "master_logo_revision": "2.1",
+  "master_logo_revision": "2.2",
   "master_logo_record": "design/v2.0/MASTER_LOGO_LOCK.json"
 }
