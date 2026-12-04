@@ -40,5 +40,6 @@
       "scope": "Correct the EX Diff upper-right corner panel to match the current badge-free family while retaining approved arrows."
     }
   },
-  "application_rollout": "design/v2.0/rollout/v2.4/manifest.json"
+  "application_rollout": "design/v2.0/rollout/v2.4/manifest.json",
+  "office_component_rollout": "design/v2.0/rollout/v2.5/manifest.json"
 }

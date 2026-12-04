@@ -1,0 +1,78 @@
+{
+  "revision": "2.5",
+  "scope": "Office component public name and lettermark change only; all other V2.4 assets are unchanged.",
+  "products": {
+    "ex-doc": {
+      "name": "EX DOC",
+      "prior_product": "ex-word",
+      "input": "design/v2.0/web/v2.1/ex-word.png",
+      "input_sha256": "6e885dba97ee6f3b6574f3f62081b016681d19ba483e6155c7bb6ff996fff3c8",
+      "files": {
+        "1024.png": "b517f318b60405e776443b54e282f4eb045c619c1b3b3317b6fdf2d6ba499411",
+        "128.png": "5d7f1444f54d8fcd761d66113d280bf28cb0376373fdaf01e4cd3acac34ab1f8",
+        "16.png": "57098d053c437f9c2b196c0accb23c087151b2583b551030a830b3f7aa406e74",
+        "24.png": "1137b2a8945fc3e687c1ca8356ca3ba207c71d46694889d5a6c6e301edd3d7df",
+        "256.png": "1967b72a60ba950d2169ab8f13980b7039bb51605a362f707b30c3215c1d3c34",
+        "32.png": "95a1087bc2bf3d5c6ba69a63032d4ba1bf5b2d108d2f48cb0f706a027597c2d1",
+        "48.png": "bbb22df397a08ac9f29526f52a02826aa2a7f79e6bc4e2622d1156d317b56e71",
+        "512.png": "5f49b8d69f6343dd5ccfc9bb6ec903dbb2d6e1a11a835b2d2213f38640d732b5",
+        "64.png": "fb33e8a13006089698718d6aa9f77c84e1b5b6e87a952729461945334d4fad76",
+        "icon.icns": "b967b0a9f11fc9211b2bbfd317a19fbfb74885a7efbfa99603508459a10b6e59",
+        "icon.ico": "6030349ddbb797e3521ae4fffced2bda905a09fb73425cc2db36fe1c2dcd7e73",
+        "native.png": "66b3ab92c454ba5a0fd0768b1cfd6ad81c4403043324c1f40b7d7187ff330556",
+        "source.png": "ca4b37679b2f51243852f64199a12672287a62f5b3e10b321d2ff480ec2fc743"
+      }
+    },
+    "ex-xls": {
+      "name": "EX XLS",
+      "prior_product": "ex-excel",
+      "input": "design/v2.0/web/v2.1/ex-excel.png",
+      "input_sha256": "f219a041a6e550deaaf7ec283f6fade3dda1a81082552efd4378153b1e1249d6",
+      "files": {
+        "1024.png": "1c3f80a7867f6e85a397868d8d9a6c1ab26d5b053f2245b1ed432350c2851223",
+        "128.png": "56ac68c1a34f5580ade13b1512633aff8121740342406060121ad95707654703",
+        "16.png": "bd9af2a3979491bba8e6ac2a8b8bb729be2ab8c0261c36cc034e4f7bcc4de97a",
+        "24.png": "b405a76c6ec7f605dbbcb8f08d3a4d49979bea58c2097e91c60a80b6847f11c5",
+        "256.png": "8a9cda08b69a0f2552d4bb40b6ac7787c7e0b68967dbe042a6d668d82c28bdd8",
+        "32.png": "5f0d0f1f0b6fcc08156262767848cc1eaa3a7b37790847b748f7b875abc84bbe",
+        "48.png": "bf5bab92ab190290feedee91a3e0dbbfd11016eaaf0caa30fc10cb968f2dc870",
+        "512.png": "3279b51cef247cb6c34f550db9f9cb743c8465bec9fbfa2ff4fc41c65cbdc1d6",
+        "64.png": "cbfdd97968827d883742d08f698c46b47f341e218ecdee726ff3cb936c0e8d17",
+        "icon.icns": "8c996cfb964c79cf4ce0af83d8ee68a55fa9ad2c1a8e5540d977e77c3b224fbd",
+        "icon.ico": "f268bf334b82b784b0a1f95899edaa2eb4a5c3a96dbd6764ae8a9c5fe0b03af5",
+        "native.png": "5a2a6da3b22d7f4ff4dcc68f8bf430274696e351fa5ef31494f037bc2b0a5093",
+        "source.png": "9aa27da6748de88a8949019c865a82d1cc8a4ffdfb1b3a8f79b3d9e9854a8c5e"
+      }
+    },
+    "ex-ppt": {
+      "name": "EX PPT",
+      "prior_product": "ex-powerpoint",
+      "input": "design/v2.0/web/v2.1/ex-powerpoint.png",
+      "input_sha256": "c899960e0c6991a3fbcf993b97b5cfd3d1882c6667633d034160f40ed350d532",
+      "files": {
+        "1024.png": "ee06b4d8e31f707cd41e62004ecec89e622246364c6dae6ef259b158b1c7ab96",
+        "128.png": "9ba099d8790d214cdefb0c0bf23c848814efadc276637084936f329a56e8a3dd",
+        "16.png": "d286f61bda450bb51212dd15e81f0e4510548ad68d657421592c4de6242200fc",
+        "24.png": "f62c5cfce04963018034149fab532dad5415722be0d58e37d76fb8d7a17122b2",
+        "256.png": "e1f51ee32f6843882356f04d7a5e85c78e1ecffb3fac2811fc3db555d77a2674",
+        "32.png": "5f082a02815582b45284ced86d2ebba591e693c989ad38606bc07455bda00ef4",
+        "48.png": "bff4695fd068d020114f58b0f10c9a96c9ca0730c10277ca16ceadb7ab43f240",
+        "512.png": "a1aa7b9900e0db8de8a362c4c74f9a9e5f11a36e99c6cb1af9d18148616d7e38",
+        "64.png": "a299a9a95166f34cc8a1ff609a9b95e3d283424de1645131fe4163ce18d96e1c",
+        "icon.icns": "d6fd33ae5f7137fc1b454bd0dacd3c1a9d35742cd9e5f0557ada2258cb3bf219",
+        "icon.ico": "90fd37282ce2275dc0fb58a14646f95639943070ffbdee64dbaf25de79b4b41b",
+        "native.png": "5460fe16dcf8b8f26253cd823bdaf4bf1e2aa613f8d7137e3749208c4b6ccc7e",
+        "source.png": "c2a9cdde7f33b60a098cb580c4df7f5373db982e84db0fa42adff01bee1d3d03"
+      }
+    }
+  },
+  "web_files": {
+    "ex-doc.png": "3912691f1d476eea4c6cb417df085dfc7e56a96e6a5a96f1cf6f112618e7de24",
+    "ex-doc.webp": "0650a06b4fd8191d65600ace5ad62ceefbaf0c75c701fe74cbb610d4872b97de",
+    "ex-ppt.png": "80896ab0c7f5a92eadbf04153cfcdcf30f91d1a46a10cfc00286f53d12141088",
+    "ex-ppt.webp": "20f7862238a005384fc75eba09cd2d36c8504f1ae3bee4ce49beeeea26b4a1a6",
+    "ex-xls.png": "4abf306cfe5bf5239f8c5cb497f03f74aa95b601e91e02d88e449b5eacf84ee0",
+    "ex-xls.webp": "16065fece73414be2afb6930e74c0fd52f63d6c8c21daf9af9e80365ec681dab"
+  },
+  "notes": "Existing source-derived raster tiles, new vector-font-rendered lettering; preserves the color palette, diagonal accent and rounded silhouette. No native high resolution source for the original background."
+}

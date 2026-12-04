@@ -68,3 +68,7 @@ N1 leaves external repositories, applications, website, DNS and releases untouch
 ## EX Pilot — 2026-12-02
 
 The owner approved EX Pilot in place of the previous Execvori EX name and proposed EX Execvori name. Target repository: xzcode/ex-pilot. The former proposed name/slug remains a lookup alias only, never a published repository. Repository rename verified on 2026-12-02: xzcode/ex-pilot retains ID 1477618665, master, and history. Keep the stable product ID, legacy alias, asset path and hashes.
+
+## EX Office components (V2.5)
+
+Use EX DOC (DOC/DOCX), EX XLS (XLS/XLSX), and EX PPT (PPT/PPTX). These are component names, not separate repositories. EX Office remains the suite name. See [V2.5 assets](design/v2.0/rollout/v2.5/manifest.json).
